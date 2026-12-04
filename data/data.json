@@ -3,7 +3,7 @@
   "masthead": "Marion Hall of Fame",
   "team": "Marion HoF 2027",
   "season_label": "2026-27",
-  "updated": "Fri Dec 4, 2:25 PM ET",
+  "updated": "Fri Dec 4, 4:07 PM ET",
   "pull_date": "Fri Dec 4",
   "weights": {
    "PTS": 1.0,
@@ -3350,7 +3350,7 @@
     "pos": [
      "G"
     ],
-    "tag": "P",
+    "tag": "",
     "wv": false,
     "own": 72.0,
     "gp": 18,
@@ -3789,7 +3789,7 @@
     ],
     "tag": "",
     "wv": false,
-    "own": 34.0,
+    "own": 35.0,
     "gp": 21,
     "fp": 484.0,
     "ppg": 23.05,
@@ -5058,7 +5058,7 @@
     "pos": [
      "G"
     ],
-    "tag": "P",
+    "tag": "",
     "wv": false,
     "own": 72.0,
     "gp": 12,
