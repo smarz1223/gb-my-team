@@ -3,8 +3,8 @@
   "masthead": "Marion Hall of Fame",
   "team": "Marion HoF 2027",
   "season_label": "2026-27",
-  "updated": "Mon Dec 14, 9:38 AM ET",
-  "pull_date": "Mon Dec 14",
+  "updated": "Tue Dec 15, 5:16 AM ET",
+  "pull_date": "Tue Dec 15",
   "weights": {
    "PTS": 1.0,
    "REB": 1.2,
@@ -24,163 +24,163 @@
  "lines": {
   "season": {
    "G": {
-    "ppg": 31.74,
+    "ppg": 30.44,
     "n": 5,
-    "min_gp": 13,
-    "max_gp": 26,
+    "min_gp": 14,
+    "max_gp": 27,
     "members": [
-     "Kyshawn George",
      "Anthony Black",
      "Ayo Dosunmu",
      "Brandin Podziemski",
-     "Ajay Mitchell"
+     "Ajay Mitchell",
+     "Derrick White"
     ]
    },
    "F": {
-    "ppg": 31.66,
+    "ppg": 30.65,
     "n": 5,
-    "min_gp": 13,
-    "max_gp": 26,
+    "min_gp": 14,
+    "max_gp": 27,
     "members": [
-     "Kyshawn George",
      "Anthony Black",
      "Moussa Diabaté",
      "Miles Bridges",
-     "Ajay Mitchell"
+     "Ajay Mitchell",
+     "Jalen Smith"
     ]
    },
    "C": {
-    "ppg": 29.63,
+    "ppg": 29.51,
     "n": 5,
-    "min_gp": 13,
-    "max_gp": 26,
+    "min_gp": 14,
+    "max_gp": 27,
     "members": [
      "Moussa Diabaté",
      "Day'Ron Sharpe",
+     "Isaiah Hartenstein",
      "Jalen Smith",
-     "Wendell Carter Jr.",
-     "Isaiah Hartenstein"
+     "Wendell Carter Jr."
     ]
    },
    "ALL": {
-    "ppg": 31.94,
+    "ppg": 31.13,
     "n": 5,
-    "min_gp": 13,
-    "max_gp": 26,
+    "min_gp": 14,
+    "max_gp": 27,
     "members": [
-     "Kyshawn George",
      "Anthony Black",
-     "Ayo Dosunmu",
      "Moussa Diabaté",
+     "Ayo Dosunmu",
+     "Miles Bridges",
      "Brandin Podziemski"
     ]
    }
   },
   "l30": {
    "G": {
-    "ppg": 32.63,
+    "ppg": 31.18,
     "n": 5,
     "min_gp": 7,
     "max_gp": 14,
     "members": [
-     "Kyshawn George",
      "Coby White",
      "Cam Spencer",
      "Jrue Holiday",
-     "Ayo Dosunmu"
+     "Ayo Dosunmu",
+     "Ajay Mitchell"
     ]
    },
    "F": {
-    "ppg": 31.74,
+    "ppg": 30.39,
     "n": 5,
     "min_gp": 7,
     "max_gp": 14,
     "members": [
-     "Kyshawn George",
      "Moussa Diabaté",
-     "Matas Buzelis",
      "Ajay Mitchell",
-     "Devin Vassell"
+     "Matas Buzelis",
+     "Devin Vassell",
+     "Derik Queen"
     ]
    },
    "C": {
-    "ppg": 31.12,
+    "ppg": 30.91,
     "n": 5,
     "min_gp": 7,
     "max_gp": 14,
     "members": [
      "Moussa Diabaté",
      "Day'Ron Sharpe",
+     "Rudy Gobert",
      "Jakob Poeltl",
-     "Jalen Smith",
      "Derik Queen"
     ]
    },
    "ALL": {
-    "ppg": 33.71,
+    "ppg": 32.54,
     "n": 5,
     "min_gp": 7,
     "max_gp": 14,
     "members": [
-     "Kyshawn George",
      "Moussa Diabaté",
      "Coby White",
      "Day'Ron Sharpe",
-     "Cam Spencer"
+     "Cam Spencer",
+     "Jrue Holiday"
     ]
    }
   },
   "l14": {
    "G": {
-    "ppg": 36.41,
+    "ppg": 34.26,
     "n": 5,
     "min_gp": 3,
-    "max_gp": 5,
+    "max_gp": 6,
     "members": [
-     "Kyshawn George",
-     "Brandin Podziemski",
      "Bones Hyland",
+     "Derrick White",
      "Cam Spencer",
-     "De'Aaron Fox"
+     "Coby White",
+     "Mikel Brown Jr."
     ]
    },
    "F": {
-    "ppg": 34.78,
+    "ppg": 32.57,
     "n": 5,
     "min_gp": 3,
-    "max_gp": 5,
+    "max_gp": 6,
     "members": [
-     "Kyshawn George",
-     "Devin Vassell",
-     "Mikal Bridges",
      "Moussa Diabaté",
-     "Isaiah Joe"
+     "Mikal Bridges",
+     "Toumani Camara",
+     "Anthony Black",
+     "Ace Bailey"
     ]
    },
    "C": {
-    "ppg": 34.09,
+    "ppg": 32.79,
     "n": 5,
     "min_gp": 3,
-    "max_gp": 5,
+    "max_gp": 6,
     "members": [
-     "Daniel Gafford",
      "Aday Mara",
      "Moussa Diabaté",
-     "Jakob Poeltl",
-     "Rudy Gobert"
+     "Rudy Gobert",
+     "Jaxson Hayes",
+     "Day'Ron Sharpe"
     ]
    },
    "ALL": {
-    "ppg": 36.94,
+    "ppg": 35.13,
     "n": 5,
     "min_gp": 3,
-    "max_gp": 5,
+    "max_gp": 6,
     "members": [
-     "Kyshawn George",
-     "Brandin Podziemski",
-     "Daniel Gafford",
      "Bones Hyland",
-     "Aday Mara"
+     "Aday Mara",
+     "Moussa Diabaté",
+     "Mikal Bridges",
+     "Derrick White"
     ]
    }
   }
@@ -193,7 +193,7 @@
     "F",
     "C"
    ],
-   "tag": "",
+   "tag": "Q",
    "status": "Active",
    "nostarts": false,
    "w": {
@@ -239,16 +239,16 @@
      "own": 100.0
     },
     "l14": {
-     "gp": 5,
-     "fp": 239.6,
-     "mpg": 35.6,
+     "gp": 4,
+     "fp": 190.0,
+     "mpg": 35.5,
      "st": {
-      "PTS": 120.0,
-      "REB": 43.0,
-      "AST": 46.0,
-      "ST": 3.0,
-      "BLK": 3.0,
-      "TO": 19.0
+      "PTS": 93.0,
+      "REB": 40.0,
+      "AST": 38.0,
+      "ST": 2.0,
+      "BLK": 1.0,
+      "TO": 17.0
      },
      "own": 100.0
     }
@@ -360,16 +360,16 @@
      "own": 100.0
     },
     "l30": {
-     "gp": 12,
-     "fp": 523.1,
-     "mpg": 36.1,
+     "gp": 11,
+     "fp": 476.2,
+     "mpg": 35.9,
      "st": {
-      "PTS": 307.0,
-      "REB": 48.0,
-      "AST": 57.0,
+      "PTS": 284.0,
+      "REB": 41.0,
+      "AST": 48.0,
       "ST": 20.0,
-      "BLK": 13.0,
-      "TO": 26.0
+      "BLK": 11.0,
+      "TO": 22.0
      },
      "own": 100.0
     },
@@ -400,126 +400,59 @@
    "nostarts": false,
    "w": {
     "forme": {
-     "gp": 24,
-     "fp": 880.7,
+     "gp": 25,
+     "fp": 914.4,
      "mpg": null,
      "st": {
-      "PTS": 542.0,
-      "REB": 146.0,
-      "AST": 109.0,
+      "PTS": 567.0,
+      "REB": 157.0,
+      "AST": 110.0,
       "ST": 26.0,
       "BLK": 3.0,
-      "TO": 87.0
+      "TO": 93.0
      }
     },
     "season": {
-     "gp": 24,
-     "fp": 880.7,
+     "gp": 25,
+     "fp": 914.4,
      "mpg": 33.9,
      "st": {
-      "PTS": 542.0,
-      "REB": 146.0,
-      "AST": 109.0,
+      "PTS": 567.0,
+      "REB": 157.0,
+      "AST": 110.0,
       "ST": 26.0,
       "BLK": 3.0,
-      "TO": 87.0
+      "TO": 93.0
      },
-     "own": 95.0
+     "own": 96.0
     },
     "l30": {
      "gp": 13,
-     "fp": 508.0,
-     "mpg": 34.5,
+     "fp": 502.4,
+     "mpg": 34.8,
      "st": {
-      "PTS": 325.0,
-      "REB": 75.0,
-      "AST": 54.0,
-      "ST": 18.0,
+      "PTS": 328.0,
+      "REB": 82.0,
+      "AST": 50.0,
+      "ST": 15.0,
       "BLK": 1.0,
-      "TO": 45.0
+      "TO": 47.0
      },
-     "own": 95.0
+     "own": 96.0
     },
     "l14": {
      "gp": 5,
-     "fp": 197.9,
+     "fp": 197.6,
      "mpg": 35.4,
      "st": {
-      "PTS": 120.0,
-      "REB": 32.0,
-      "AST": 23.0,
-      "ST": 8.0,
+      "PTS": 125.0,
+      "REB": 38.0,
+      "AST": 20.0,
+      "ST": 6.0,
       "BLK": 0.0,
-      "TO": 19.0
+      "TO": 21.0
      },
-     "own": 95.0
-    }
-   }
-  },
-  {
-   "name": "Jeremiah Fears",
-   "team": "NOP",
-   "pos": [
-    "G"
-   ],
-   "tag": "",
-   "status": "Active",
-   "nostarts": false,
-   "w": {
-    "forme": {
-     "gp": 3,
-     "fp": 66.7,
-     "mpg": null,
-     "st": {
-      "PTS": 30.0,
-      "REB": 11.0,
-      "AST": 9.0,
-      "ST": 0.0,
-      "BLK": 4.0,
-      "TO": 2.0
-     }
-    },
-    "season": {
-     "gp": 26,
-     "fp": 825.5,
-     "mpg": 30.5,
-     "st": {
-      "PTS": 400.0,
-      "REB": 120.0,
-      "AST": 141.0,
-      "ST": 33.0,
-      "BLK": 14.0,
-      "TO": 71.0
-     },
-     "own": 83.0
-    },
-    "l30": {
-     "gp": 13,
-     "fp": 431.7,
-     "mpg": 31.8,
-     "st": {
-      "PTS": 199.0,
-      "REB": 61.0,
-      "AST": 75.0,
-      "ST": 20.0,
-      "BLK": 7.0,
-      "TO": 34.0
-     },
-     "own": 83.0
-    },
-    "l14": {
-     "gp": 5,
-     "fp": 147.7,
-     "mpg": 28.6,
-     "st": {
-      "PTS": 71.0,
-      "REB": 21.0,
-      "AST": 25.0,
-      "ST": 2.0,
-      "BLK": 5.0,
-      "TO": 7.0
-     },
-     "own": 83.0
+     "own": 96.0
     }
    }
   },
@@ -534,59 +467,126 @@
    "nostarts": false,
    "w": {
     "forme": {
-     "gp": 10,
-     "fp": 330.9,
+     "gp": 11,
+     "fp": 365.7,
      "mpg": null,
      "st": {
-      "PTS": 158.0,
-      "REB": 22.0,
-      "AST": 83.0,
-      "ST": 13.0,
+      "PTS": 168.0,
+      "REB": 26.0,
+      "AST": 97.0,
+      "ST": 14.0,
       "BLK": 4.0,
-      "TO": 29.0
+      "TO": 33.0
      }
     },
     "season": {
-     "gp": 24,
-     "fp": 822.7,
+     "gp": 25,
+     "fp": 857.5,
      "mpg": 35.4,
      "st": {
-      "PTS": 383.0,
-      "REB": 56.0,
-      "AST": 207.0,
-      "ST": 29.0,
+      "PTS": 393.0,
+      "REB": 60.0,
+      "AST": 221.0,
+      "ST": 30.0,
       "BLK": 13.0,
-      "TO": 64.0
+      "TO": 68.0
      },
      "own": 90.0
     },
     "l30": {
      "gp": 12,
-     "fp": 388.3,
-     "mpg": 34.8,
+     "fp": 381.8,
+     "mpg": 35.1,
      "st": {
-      "PTS": 180.0,
+      "PTS": 175.0,
       "REB": 29.0,
-      "AST": 97.0,
-      "ST": 15.0,
-      "BLK": 6.0,
+      "AST": 102.0,
+      "ST": 14.0,
+      "BLK": 4.0,
       "TO": 35.0
      },
      "own": 90.0
     },
     "l14": {
-     "gp": 5,
-     "fp": 150.5,
-     "mpg": 34.0,
+     "gp": 6,
+     "fp": 185.3,
+     "mpg": 34.2,
      "st": {
-      "PTS": 65.0,
-      "REB": 10.0,
-      "AST": 41.0,
-      "ST": 5.0,
+      "PTS": 75.0,
+      "REB": 14.0,
+      "AST": 55.0,
+      "ST": 6.0,
       "BLK": 3.0,
-      "TO": 12.0
+      "TO": 16.0
      },
      "own": 90.0
+    }
+   }
+  },
+  {
+   "name": "Jeremiah Fears",
+   "team": "NOP",
+   "pos": [
+    "G"
+   ],
+   "tag": "",
+   "status": "Active",
+   "nostarts": false,
+   "w": {
+    "forme": {
+     "gp": 4,
+     "fp": 88.4,
+     "mpg": null,
+     "st": {
+      "PTS": 44.0,
+      "REB": 12.0,
+      "AST": 14.0,
+      "ST": 0.0,
+      "BLK": 5.0,
+      "TO": 6.0
+     }
+    },
+    "season": {
+     "gp": 27,
+     "fp": 847.2,
+     "mpg": 30.5,
+     "st": {
+      "PTS": 414.0,
+      "REB": 121.0,
+      "AST": 146.0,
+      "ST": 33.0,
+      "BLK": 15.0,
+      "TO": 75.0
+     },
+     "own": 82.0
+    },
+    "l30": {
+     "gp": 13,
+     "fp": 421.1,
+     "mpg": 31.5,
+     "st": {
+      "PTS": 200.0,
+      "REB": 58.0,
+      "AST": 73.0,
+      "ST": 18.0,
+      "BLK": 8.0,
+      "TO": 36.0
+     },
+     "own": 82.0
+    },
+    "l14": {
+     "gp": 5,
+     "fp": 138.8,
+     "mpg": 27.2,
+     "st": {
+      "PTS": 64.0,
+      "REB": 19.0,
+      "AST": 24.0,
+      "ST": 2.0,
+      "BLK": 6.0,
+      "TO": 8.0
+     },
+     "own": 82.0
     }
    }
   },
@@ -628,18 +628,85 @@
      "own": 100.0
     },
     "l30": {
-     "gp": 4,
-     "fp": 171.8,
-     "mpg": 35.5,
+     "gp": 3,
+     "fp": 117.8,
+     "mpg": 35.3,
      "st": {
-      "PTS": 88.0,
-      "REB": 19.0,
-      "AST": 38.0,
-      "ST": 3.0,
-      "BLK": 3.0,
-      "TO": 14.0
+      "PTS": 55.0,
+      "REB": 14.0,
+      "AST": 30.0,
+      "ST": 2.0,
+      "BLK": 2.0,
+      "TO": 11.0
      },
      "own": 100.0
+    }
+   }
+  },
+  {
+   "name": "Daniel Gafford",
+   "team": "DAL",
+   "pos": [
+    "C"
+   ],
+   "tag": "",
+   "status": "Active",
+   "nostarts": false,
+   "w": {
+    "forme": {
+     "gp": 1,
+     "fp": 41.7,
+     "mpg": null,
+     "st": {
+      "PTS": 16.0,
+      "REB": 11.0,
+      "AST": 1.0,
+      "ST": 3.0,
+      "BLK": 1.0,
+      "TO": 1.0
+     }
+    },
+    "season": {
+     "gp": 24,
+     "fp": 653.5,
+     "mpg": 23.7,
+     "st": {
+      "PTS": 246.0,
+      "REB": 145.0,
+      "AST": 49.0,
+      "ST": 26.0,
+      "BLK": 38.0,
+      "TO": 32.0
+     },
+     "own": 59.0
+    },
+    "l30": {
+     "gp": 11,
+     "fp": 345.1,
+     "mpg": 26.7,
+     "st": {
+      "PTS": 127.0,
+      "REB": 78.0,
+      "AST": 25.0,
+      "ST": 18.0,
+      "BLK": 16.0,
+      "TO": 15.0
+     },
+     "own": 59.0
+    },
+    "l14": {
+     "gp": 4,
+     "fp": 183.3,
+     "mpg": 31.5,
+     "st": {
+      "PTS": 75.0,
+      "REB": 39.0,
+      "AST": 7.0,
+      "ST": 12.0,
+      "BLK": 7.0,
+      "TO": 6.0
+     },
+     "own": 59.0
     }
    }
   },
@@ -1052,36 +1119,36 @@
       "gp": 23,
       "ppg": 46.44,
       "fp": 1068.1,
-      "gap": 14.78,
-      "pts": 339.9
+      "gap": 15.79,
+      "pts": 363.1
      },
      "season": {
       "gp": 23,
       "ppg": 46.44,
       "fp": 1068.1,
-      "gap": 14.78,
-      "pts": 339.9
+      "gap": 15.79,
+      "pts": 363.1
      },
      "l30": {
       "gp": 12,
       "ppg": 43.32,
       "fp": 519.9,
-      "gap": 11.58,
-      "pts": 139.0
+      "gap": 12.93,
+      "pts": 155.2
      },
      "l14": {
-      "gp": 5,
-      "ppg": 47.92,
-      "fp": 239.6,
-      "gap": 13.14,
-      "pts": 65.7
+      "gp": 4,
+      "ppg": 47.5,
+      "fp": 190.0,
+      "gap": 14.93,
+      "pts": 59.7
      }
     },
     "flags": [],
     "notes": [],
     "small": false,
     "pt": -0.07,
-    "mt": 0.07
+    "mt": 0.06
    },
    {
     "p": 0,
@@ -1092,36 +1159,36 @@
       "gp": 23,
       "ppg": 46.44,
       "fp": 1068.1,
-      "gap": 16.81,
-      "pts": 386.6
+      "gap": 16.93,
+      "pts": 389.4
      },
      "season": {
       "gp": 23,
       "ppg": 46.44,
       "fp": 1068.1,
-      "gap": 16.81,
-      "pts": 386.6
+      "gap": 16.93,
+      "pts": 389.4
      },
      "l30": {
       "gp": 12,
       "ppg": 43.32,
       "fp": 519.9,
-      "gap": 12.2,
-      "pts": 146.5
+      "gap": 12.41,
+      "pts": 149.0
      },
      "l14": {
-      "gp": 5,
-      "ppg": 47.92,
-      "fp": 239.6,
-      "gap": 13.83,
-      "pts": 69.1
+      "gp": 4,
+      "ppg": 47.5,
+      "fp": 190.0,
+      "gap": 14.71,
+      "pts": 58.8
      }
     },
     "flags": [],
     "notes": [],
     "small": false,
     "pt": -0.07,
-    "mt": 0.07
+    "mt": 0.06
    },
    {
     "p": 1,
@@ -1132,29 +1199,29 @@
       "gp": 23,
       "ppg": 43.29,
       "fp": 995.6,
-      "gap": 11.55,
-      "pts": 265.6
+      "gap": 12.85,
+      "pts": 295.5
      },
      "season": {
       "gp": 23,
       "ppg": 43.29,
       "fp": 995.6,
-      "gap": 11.55,
-      "pts": 265.6
+      "gap": 12.85,
+      "pts": 295.5
      },
      "l30": {
       "gp": 11,
       "ppg": 45.05,
       "fp": 495.5,
-      "gap": 12.42,
-      "pts": 136.6
+      "gap": 13.87,
+      "pts": 152.5
      },
      "l14": {
       "gp": 5,
       "ppg": 48.86,
       "fp": 244.3,
-      "gap": 12.45,
-      "pts": 62.3
+      "gap": 14.6,
+      "pts": 73.0
      }
     },
     "flags": [],
@@ -1172,29 +1239,29 @@
       "gp": 23,
       "ppg": 43.29,
       "fp": 995.6,
-      "gap": 11.63,
-      "pts": 267.4
+      "gap": 12.64,
+      "pts": 290.6
      },
      "season": {
       "gp": 23,
       "ppg": 43.29,
       "fp": 995.6,
-      "gap": 11.63,
-      "pts": 267.4
+      "gap": 12.64,
+      "pts": 290.6
      },
      "l30": {
       "gp": 11,
       "ppg": 45.05,
       "fp": 495.5,
-      "gap": 13.31,
-      "pts": 146.4
+      "gap": 14.66,
+      "pts": 161.2
      },
      "l14": {
       "gp": 5,
       "ppg": 48.86,
       "fp": 244.3,
-      "gap": 14.08,
-      "pts": 70.4
+      "gap": 16.29,
+      "pts": 81.4
      }
     },
     "flags": [],
@@ -1212,29 +1279,29 @@
       "gp": 22,
       "ppg": 43.85,
       "fp": 964.6,
-      "gap": 12.11,
-      "pts": 266.3
+      "gap": 13.41,
+      "pts": 294.9
      },
      "season": {
       "gp": 22,
       "ppg": 43.85,
       "fp": 964.6,
-      "gap": 12.11,
-      "pts": 266.3
+      "gap": 13.41,
+      "pts": 294.9
      },
      "l30": {
-      "gp": 12,
-      "ppg": 43.59,
-      "fp": 523.1,
-      "gap": 10.96,
-      "pts": 131.5
+      "gp": 11,
+      "ppg": 43.29,
+      "fp": 476.2,
+      "gap": 12.11,
+      "pts": 133.2
      },
      "l14": {
       "gp": 4,
       "ppg": 43.65,
       "fp": 174.6,
-      "gap": 7.24,
-      "pts": 29.0
+      "gap": 9.39,
+      "pts": 37.6
      }
     },
     "flags": [],
@@ -1249,32 +1316,32 @@
     "line": "F",
     "c": {
      "forme": {
-      "gp": 24,
-      "ppg": 36.7,
-      "fp": 880.7,
-      "gap": 5.04,
-      "pts": 120.9
+      "gp": 25,
+      "ppg": 36.58,
+      "fp": 914.4,
+      "gap": 5.93,
+      "pts": 148.2
      },
      "season": {
-      "gp": 24,
-      "ppg": 36.7,
-      "fp": 880.7,
-      "gap": 5.04,
-      "pts": 120.9
+      "gp": 25,
+      "ppg": 36.58,
+      "fp": 914.4,
+      "gap": 5.93,
+      "pts": 148.2
      },
      "l30": {
       "gp": 13,
-      "ppg": 39.08,
-      "fp": 508.0,
-      "gap": 7.34,
-      "pts": 95.4
+      "ppg": 38.65,
+      "fp": 502.4,
+      "gap": 8.26,
+      "pts": 107.3
      },
      "l14": {
       "gp": 5,
-      "ppg": 39.58,
-      "fp": 197.9,
-      "gap": 4.8,
-      "pts": 24.0
+      "ppg": 39.52,
+      "fp": 197.6,
+      "gap": 6.95,
+      "pts": 34.7
      }
     },
     "flags": [],
@@ -1289,41 +1356,39 @@
     "line": "G",
     "c": {
      "forme": {
-      "gp": 3,
-      "ppg": 22.23,
-      "fp": 66.7,
-      "gap": -9.51,
-      "pts": -28.5
+      "gp": 11,
+      "ppg": 33.25,
+      "fp": 365.7,
+      "gap": 2.81,
+      "pts": 30.9
      },
      "season": {
-      "gp": 26,
-      "ppg": 31.75,
-      "fp": 825.5,
-      "gap": 0.01,
-      "pts": 0.3
+      "gp": 25,
+      "ppg": 34.3,
+      "fp": 857.5,
+      "gap": 3.86,
+      "pts": 96.5
      },
      "l30": {
-      "gp": 13,
-      "ppg": 33.21,
-      "fp": 431.7,
-      "gap": 0.58,
-      "pts": 7.5
+      "gp": 12,
+      "ppg": 31.82,
+      "fp": 381.8,
+      "gap": 0.64,
+      "pts": 7.6
      },
      "l14": {
-      "gp": 5,
-      "ppg": 29.54,
-      "fp": 147.7,
-      "gap": -6.87,
-      "pts": -34.3
+      "gp": 6,
+      "ppg": 30.88,
+      "fp": 185.3,
+      "gap": -3.38,
+      "pts": -20.3
      }
     },
     "flags": [],
-    "notes": [
-     "Small sample"
-    ],
-    "small": true,
-    "pt": 0.05,
-    "mt": -0.06
+    "notes": [],
+    "small": false,
+    "pt": -0.07,
+    "mt": -0.03
    },
    {
     "p": 5,
@@ -1331,43 +1396,41 @@
     "line": "G",
     "c": {
      "forme": {
-      "gp": 10,
-      "ppg": 33.09,
-      "fp": 330.9,
-      "gap": 1.35,
-      "pts": 13.5
+      "gp": 4,
+      "ppg": 22.1,
+      "fp": 88.4,
+      "gap": -8.34,
+      "pts": -33.4
      },
      "season": {
-      "gp": 24,
-      "ppg": 34.28,
-      "fp": 822.7,
-      "gap": 2.54,
-      "pts": 60.9
+      "gp": 27,
+      "ppg": 31.38,
+      "fp": 847.2,
+      "gap": 0.94,
+      "pts": 25.3
      },
      "l30": {
-      "gp": 12,
-      "ppg": 32.36,
-      "fp": 388.3,
-      "gap": -0.27,
-      "pts": -3.3
+      "gp": 13,
+      "ppg": 32.39,
+      "fp": 421.1,
+      "gap": 1.21,
+      "pts": 15.8
      },
      "l14": {
       "gp": 5,
-      "ppg": 30.1,
-      "fp": 150.5,
-      "gap": -6.31,
-      "pts": -31.5
+      "ppg": 27.76,
+      "fp": 138.8,
+      "gap": -6.5,
+      "pts": -32.5
      }
     },
-    "flags": [
-     "Poor performer"
-    ],
+    "flags": [],
     "notes": [
-     "Poor performer"
+     "Small sample"
     ],
-    "small": false,
-    "pt": -0.06,
-    "mt": -0.04
+    "small": true,
+    "pt": 0.03,
+    "mt": -0.11
    },
    {
     "p": 6,
@@ -1378,33 +1441,75 @@
       "gp": 15,
       "ppg": 46.11,
       "fp": 691.7,
-      "gap": 14.37,
-      "pts": 215.6
+      "gap": 15.67,
+      "pts": 235.1
      },
      "season": {
       "gp": 15,
       "ppg": 46.11,
       "fp": 691.7,
-      "gap": 14.37,
-      "pts": 215.6
+      "gap": 15.67,
+      "pts": 235.1
      },
      "l30": {
-      "gp": 4,
-      "ppg": 42.95,
-      "fp": 171.8,
-      "gap": 10.32,
-      "pts": 41.3
+      "gp": 3,
+      "ppg": 39.27,
+      "fp": 117.8,
+      "gap": 8.09,
+      "pts": 24.3
      },
      "l14": null
     },
     "flags": [],
     "notes": [],
     "small": false,
-    "pt": -0.07,
+    "pt": -0.15,
     "mt": null
    },
    {
     "p": 7,
+    "pos": "C",
+    "line": "C",
+    "c": {
+     "forme": {
+      "gp": 1,
+      "ppg": 41.7,
+      "fp": 41.7,
+      "gap": 12.19,
+      "pts": 12.2
+     },
+     "season": {
+      "gp": 24,
+      "ppg": 27.23,
+      "fp": 653.5,
+      "gap": -2.28,
+      "pts": -54.7
+     },
+     "l30": {
+      "gp": 11,
+      "ppg": 31.37,
+      "fp": 345.1,
+      "gap": 0.46,
+      "pts": 5.1
+     },
+     "l14": {
+      "gp": 4,
+      "ppg": 45.83,
+      "fp": 183.3,
+      "gap": 13.04,
+      "pts": 52.1
+     }
+    },
+    "flags": [],
+    "notes": [
+     "Small sample"
+    ],
+    "small": true,
+    "pt": 0.15,
+    "mt": 0.33
+   },
+   {
+    "p": 8,
     "pos": "G",
     "line": "G",
     "c": {
@@ -1412,69 +1517,29 @@
       "gp": 8,
       "ppg": 35.23,
       "fp": 281.8,
-      "gap": 3.49,
-      "pts": 27.9
+      "gap": 4.79,
+      "pts": 38.3
      },
      "season": {
       "gp": 8,
       "ppg": 35.23,
       "fp": 281.8,
-      "gap": 3.49,
-      "pts": 27.9
+      "gap": 4.79,
+      "pts": 38.3
      },
      "l30": {
       "gp": 8,
       "ppg": 35.23,
       "fp": 281.8,
-      "gap": 2.59,
-      "pts": 20.8
+      "gap": 4.05,
+      "pts": 32.4
      },
      "l14": {
       "gp": 4,
       "ppg": 42.12,
       "fp": 168.5,
-      "gap": 5.72,
-      "pts": 22.9
-     }
-    },
-    "flags": [],
-    "notes": [],
-    "small": false,
-    "pt": 0.0,
-    "mt": 0.12
-   },
-   {
-    "p": 7,
-    "pos": "F",
-    "line": "F",
-    "c": {
-     "forme": {
-      "gp": 8,
-      "ppg": 35.23,
-      "fp": 281.8,
-      "gap": 3.57,
-      "pts": 28.5
-     },
-     "season": {
-      "gp": 8,
-      "ppg": 35.23,
-      "fp": 281.8,
-      "gap": 3.57,
-      "pts": 28.5
-     },
-     "l30": {
-      "gp": 8,
-      "ppg": 35.23,
-      "fp": 281.8,
-      "gap": 3.49,
-      "pts": 27.9
-     },
-     "l14": {
-      "gp": 4,
-      "ppg": 42.12,
-      "fp": 168.5,
-      "gap": 7.34,
-      "pts": 29.4
+      "gap": 7.87,
+      "pts": 31.5
      }
     },
     "flags": [],
@@ -1485,6 +1550,46 @@
    },
    {
     "p": 8,
+    "pos": "F",
+    "line": "F",
+    "c": {
+     "forme": {
+      "gp": 8,
+      "ppg": 35.23,
+      "fp": 281.8,
+      "gap": 4.58,
+      "pts": 36.6
+     },
+     "season": {
+      "gp": 8,
+      "ppg": 35.23,
+      "fp": 281.8,
+      "gap": 4.58,
+      "pts": 36.6
+     },
+     "l30": {
+      "gp": 8,
+      "ppg": 35.23,
+      "fp": 281.8,
+      "gap": 4.84,
+      "pts": 38.7
+     },
+     "l14": {
+      "gp": 4,
+      "ppg": 42.12,
+      "fp": 168.5,
+      "gap": 9.55,
+      "pts": 38.2
+     }
+    },
+    "flags": [],
+    "notes": [],
+    "small": false,
+    "pt": 0.0,
+    "mt": 0.12
+   },
+   {
+    "p": 9,
     "pos": "C",
     "line": "C",
     "c": {
@@ -1492,8 +1597,8 @@
       "gp": 3,
       "ppg": 20.67,
       "fp": 62.0,
-      "gap": -8.96,
-      "pts": -26.9
+      "gap": -8.84,
+      "pts": -26.5
      },
      "season": null,
      "l30": null,
@@ -1508,7 +1613,7 @@
     "mt": null
    },
    {
-    "p": 9,
+    "p": 10,
     "pos": "F",
     "line": "F",
     "c": {
@@ -1516,8 +1621,8 @@
       "gp": 5,
       "ppg": 24.28,
       "fp": 121.4,
-      "gap": -7.38,
-      "pts": -36.9
+      "gap": -6.37,
+      "pts": -31.8
      },
      "season": null,
      "l30": null,
@@ -1530,7 +1635,7 @@
     "mt": null
    },
    {
-    "p": 10,
+    "p": 11,
     "pos": "C",
     "line": "C",
     "c": {
@@ -1538,8 +1643,8 @@
       "gp": 3,
       "ppg": 27.47,
       "fp": 82.4,
-      "gap": -2.16,
-      "pts": -6.5
+      "gap": -2.04,
+      "pts": -6.1
      },
      "season": null,
      "l30": null,
@@ -1554,7 +1659,7 @@
     "mt": null
    },
    {
-    "p": 11,
+    "p": 12,
     "pos": "F",
     "line": "F",
     "c": {
@@ -1562,8 +1667,8 @@
       "gp": 5,
       "ppg": 34.2,
       "fp": 171.0,
-      "gap": 2.54,
-      "pts": 12.7
+      "gap": 3.55,
+      "pts": 17.8
      },
      "season": null,
      "l30": null,
@@ -1576,7 +1681,7 @@
     "mt": null
    },
    {
-    "p": 11,
+    "p": 12,
     "pos": "C",
     "line": "C",
     "c": {
@@ -1584,8 +1689,8 @@
       "gp": 5,
       "ppg": 34.2,
       "fp": 171.0,
-      "gap": 4.57,
-      "pts": 22.9
+      "gap": 4.69,
+      "pts": 23.5
      },
      "season": null,
      "l30": null,
@@ -1598,7 +1703,7 @@
     "mt": null
    },
    {
-    "p": 12,
+    "p": 13,
     "pos": "G",
     "line": "G",
     "c": {
@@ -1606,32 +1711,8 @@
       "gp": 1,
       "ppg": 10.5,
       "fp": 10.5,
-      "gap": -21.24,
-      "pts": -21.2
-     },
-     "season": null,
-     "l30": null,
-     "l14": null
-    },
-    "flags": [],
-    "notes": [
-     "Small sample"
-    ],
-    "small": true,
-    "pt": null,
-    "mt": null
-   },
-   {
-    "p": 12,
-    "pos": "F",
-    "line": "F",
-    "c": {
-     "forme": {
-      "gp": 1,
-      "ppg": 10.5,
-      "fp": 10.5,
-      "gap": -21.16,
-      "pts": -21.2
+      "gap": -19.94,
+      "pts": -19.9
      },
      "season": null,
      "l30": null,
@@ -1651,11 +1732,11 @@
     "line": "F",
     "c": {
      "forme": {
-      "gp": 4,
-      "ppg": 27.1,
-      "fp": 108.4,
-      "gap": -4.56,
-      "pts": -18.2
+      "gp": 1,
+      "ppg": 10.5,
+      "fp": 10.5,
+      "gap": -20.15,
+      "pts": -20.1
      },
      "season": null,
      "l30": null,
@@ -1671,15 +1752,15 @@
    },
    {
     "p": 14,
-    "pos": "G",
-    "line": "G",
+    "pos": "F",
+    "line": "F",
     "c": {
      "forme": {
-      "gp": 2,
-      "ppg": 31.35,
-      "fp": 62.7,
-      "gap": -0.39,
-      "pts": -0.8
+      "gp": 4,
+      "ppg": 27.1,
+      "fp": 108.4,
+      "gap": -3.55,
+      "pts": -14.2
      },
      "season": null,
      "l30": null,
@@ -1699,33 +1780,35 @@
     "line": "G",
     "c": {
      "forme": {
-      "gp": 5,
-      "ppg": 31.52,
-      "fp": 157.6,
-      "gap": -0.22,
-      "pts": -1.1
+      "gp": 2,
+      "ppg": 31.35,
+      "fp": 62.7,
+      "gap": 0.91,
+      "pts": 1.8
      },
      "season": null,
      "l30": null,
      "l14": null
     },
     "flags": [],
-    "notes": [],
-    "small": false,
+    "notes": [
+     "Small sample"
+    ],
+    "small": true,
     "pt": null,
     "mt": null
    },
    {
-    "p": 15,
-    "pos": "F",
-    "line": "F",
+    "p": 16,
+    "pos": "G",
+    "line": "G",
     "c": {
      "forme": {
       "gp": 5,
       "ppg": 31.52,
       "fp": 157.6,
-      "gap": -0.14,
-      "pts": -0.7
+      "gap": 1.08,
+      "pts": 5.4
      },
      "season": null,
      "l30": null,
@@ -1739,6 +1822,28 @@
    },
    {
     "p": 16,
+    "pos": "F",
+    "line": "F",
+    "c": {
+     "forme": {
+      "gp": 5,
+      "ppg": 31.52,
+      "fp": 157.6,
+      "gap": 0.87,
+      "pts": 4.4
+     },
+     "season": null,
+     "l30": null,
+     "l14": null
+    },
+    "flags": [],
+    "notes": [],
+    "small": false,
+    "pt": null,
+    "mt": null
+   },
+   {
+    "p": 17,
     "pos": "G",
     "line": "G",
     "c": {
@@ -1746,56 +1851,8 @@
       "gp": 3,
       "ppg": 32.37,
       "fp": 97.1,
-      "gap": 0.63,
-      "pts": 1.9
-     },
-     "season": null,
-     "l30": null,
-     "l14": null
-    },
-    "flags": [],
-    "notes": [
-     "Small sample"
-    ],
-    "small": true,
-    "pt": null,
-    "mt": null
-   },
-   {
-    "p": 17,
-    "pos": "G",
-    "line": "G",
-    "c": {
-     "forme": {
-      "gp": 1,
-      "ppg": 28.4,
-      "fp": 28.4,
-      "gap": -3.34,
-      "pts": -3.3
-     },
-     "season": null,
-     "l30": null,
-     "l14": null
-    },
-    "flags": [],
-    "notes": [
-     "Small sample"
-    ],
-    "small": true,
-    "pt": null,
-    "mt": null
-   },
-   {
-    "p": 17,
-    "pos": "F",
-    "line": "F",
-    "c": {
-     "forme": {
-      "gp": 1,
-      "ppg": 28.4,
-      "fp": 28.4,
-      "gap": -3.26,
-      "pts": -3.3
+      "gap": 1.93,
+      "pts": 5.8
      },
      "season": null,
      "l30": null,
@@ -1811,15 +1868,39 @@
    },
    {
     "p": 18,
-    "pos": "C",
-    "line": "C",
+    "pos": "G",
+    "line": "G",
     "c": {
      "forme": {
-      "gp": 4,
-      "ppg": 28.48,
-      "fp": 113.9,
-      "gap": -1.15,
-      "pts": -4.6
+      "gp": 1,
+      "ppg": 28.4,
+      "fp": 28.4,
+      "gap": -2.04,
+      "pts": -2.0
+     },
+     "season": null,
+     "l30": null,
+     "l14": null
+    },
+    "flags": [],
+    "notes": [
+     "Small sample"
+    ],
+    "small": true,
+    "pt": null,
+    "mt": null
+   },
+   {
+    "p": 18,
+    "pos": "F",
+    "line": "F",
+    "c": {
+     "forme": {
+      "gp": 1,
+      "ppg": 28.4,
+      "fp": 28.4,
+      "gap": -2.25,
+      "pts": -2.2
      },
      "season": null,
      "l30": null,
@@ -1835,15 +1916,15 @@
    },
    {
     "p": 19,
-    "pos": "G",
-    "line": "G",
+    "pos": "C",
+    "line": "C",
     "c": {
      "forme": {
-      "gp": 1,
-      "ppg": 34.4,
-      "fp": 34.4,
-      "gap": 2.66,
-      "pts": 2.7
+      "gp": 4,
+      "ppg": 28.48,
+      "fp": 113.9,
+      "gap": -1.04,
+      "pts": -4.1
      },
      "season": null,
      "l30": null,
@@ -1859,6 +1940,30 @@
    },
    {
     "p": 20,
+    "pos": "G",
+    "line": "G",
+    "c": {
+     "forme": {
+      "gp": 1,
+      "ppg": 34.4,
+      "fp": 34.4,
+      "gap": 3.96,
+      "pts": 4.0
+     },
+     "season": null,
+     "l30": null,
+     "l14": null
+    },
+    "flags": [],
+    "notes": [
+     "Small sample"
+    ],
+    "small": true,
+    "pt": null,
+    "mt": null
+   },
+   {
+    "p": 21,
     "pos": "F",
     "line": "F",
     "c": {
@@ -1866,8 +1971,8 @@
       "gp": 1,
       "ppg": 15.6,
       "fp": 15.6,
-      "gap": -16.06,
-      "pts": -16.1
+      "gap": -15.05,
+      "pts": -15.0
      },
      "season": null,
      "l30": null,
@@ -1892,36 +1997,36 @@
       "gp": 23,
       "ppg": 46.44,
       "fp": 1068.1,
-      "gap": 14.5,
-      "pts": 333.5
+      "gap": 15.31,
+      "pts": 352.1
      },
      "season": {
       "gp": 23,
       "ppg": 46.44,
       "fp": 1068.1,
-      "gap": 14.5,
-      "pts": 333.5
+      "gap": 15.31,
+      "pts": 352.1
      },
      "l30": {
       "gp": 12,
       "ppg": 43.32,
       "fp": 519.9,
-      "gap": 9.61,
-      "pts": 115.4
+      "gap": 10.78,
+      "pts": 129.4
      },
      "l14": {
-      "gp": 5,
-      "ppg": 47.92,
-      "fp": 239.6,
-      "gap": 10.98,
-      "pts": 54.9
+      "gp": 4,
+      "ppg": 47.5,
+      "fp": 190.0,
+      "gap": 12.37,
+      "pts": 49.5
      }
     },
     "flags": [],
     "notes": [],
     "small": false,
     "pt": -0.07,
-    "mt": 0.07
+    "mt": 0.06
    },
    {
     "p": 1,
@@ -1932,29 +2037,29 @@
       "gp": 23,
       "ppg": 43.29,
       "fp": 995.6,
-      "gap": 11.35,
-      "pts": 261.0
+      "gap": 12.16,
+      "pts": 279.6
      },
      "season": {
       "gp": 23,
       "ppg": 43.29,
       "fp": 995.6,
-      "gap": 11.35,
-      "pts": 261.0
+      "gap": 12.16,
+      "pts": 279.6
      },
      "l30": {
       "gp": 11,
       "ppg": 45.05,
       "fp": 495.5,
-      "gap": 11.34,
-      "pts": 124.7
+      "gap": 12.51,
+      "pts": 137.6
      },
      "l14": {
       "gp": 5,
       "ppg": 48.86,
       "fp": 244.3,
-      "gap": 11.92,
-      "pts": 59.6
+      "gap": 13.73,
+      "pts": 68.6
      }
     },
     "flags": [],
@@ -1972,29 +2077,29 @@
       "gp": 22,
       "ppg": 43.85,
       "fp": 964.6,
-      "gap": 11.91,
-      "pts": 261.9
+      "gap": 12.72,
+      "pts": 279.7
      },
      "season": {
       "gp": 22,
       "ppg": 43.85,
       "fp": 964.6,
-      "gap": 11.91,
-      "pts": 261.9
+      "gap": 12.72,
+      "pts": 279.7
      },
      "l30": {
-      "gp": 12,
-      "ppg": 43.59,
-      "fp": 523.1,
-      "gap": 9.88,
-      "pts": 118.6
+      "gp": 11,
+      "ppg": 43.29,
+      "fp": 476.2,
+      "gap": 10.75,
+      "pts": 118.3
      },
      "l14": {
       "gp": 4,
       "ppg": 43.65,
       "fp": 174.6,
-      "gap": 6.71,
-      "pts": 26.8
+      "gap": 8.52,
+      "pts": 34.1
      }
     },
     "flags": [],
@@ -2009,32 +2114,32 @@
     "line": "ALL",
     "c": {
      "forme": {
-      "gp": 24,
-      "ppg": 36.7,
-      "fp": 880.7,
-      "gap": 4.76,
-      "pts": 114.1
+      "gp": 25,
+      "ppg": 36.58,
+      "fp": 914.4,
+      "gap": 5.45,
+      "pts": 136.2
      },
      "season": {
-      "gp": 24,
-      "ppg": 36.7,
-      "fp": 880.7,
-      "gap": 4.76,
-      "pts": 114.1
+      "gp": 25,
+      "ppg": 36.58,
+      "fp": 914.4,
+      "gap": 5.45,
+      "pts": 136.2
      },
      "l30": {
       "gp": 13,
-      "ppg": 39.08,
-      "fp": 508.0,
-      "gap": 5.37,
-      "pts": 69.8
+      "ppg": 38.65,
+      "fp": 502.4,
+      "gap": 6.11,
+      "pts": 79.4
      },
      "l14": {
       "gp": 5,
-      "ppg": 39.58,
-      "fp": 197.9,
-      "gap": 2.64,
-      "pts": 13.2
+      "ppg": 39.52,
+      "fp": 197.6,
+      "gap": 4.39,
+      "pts": 21.9
      }
     },
     "flags": [],
@@ -2049,32 +2154,76 @@
     "line": "ALL",
     "c": {
      "forme": {
-      "gp": 3,
-      "ppg": 22.23,
-      "fp": 66.7,
-      "gap": -9.71,
-      "pts": -29.1
+      "gp": 11,
+      "ppg": 33.25,
+      "fp": 365.7,
+      "gap": 2.12,
+      "pts": 23.3
      },
      "season": {
-      "gp": 26,
-      "ppg": 31.75,
-      "fp": 825.5,
-      "gap": -0.19,
-      "pts": -4.9
+      "gp": 25,
+      "ppg": 34.3,
+      "fp": 857.5,
+      "gap": 3.17,
+      "pts": 79.2
+     },
+     "l30": {
+      "gp": 12,
+      "ppg": 31.82,
+      "fp": 381.8,
+      "gap": -0.72,
+      "pts": -8.7
+     },
+     "l14": {
+      "gp": 6,
+      "ppg": 30.88,
+      "fp": 185.3,
+      "gap": -4.25,
+      "pts": -25.5
+     }
+    },
+    "flags": [
+     "Poor performer"
+    ],
+    "notes": [
+     "Poor performer"
+    ],
+    "small": false,
+    "pt": -0.07,
+    "mt": -0.03
+   },
+   {
+    "p": 5,
+    "pos": "G",
+    "line": "ALL",
+    "c": {
+     "forme": {
+      "gp": 4,
+      "ppg": 22.1,
+      "fp": 88.4,
+      "gap": -9.03,
+      "pts": -36.1
+     },
+     "season": {
+      "gp": 27,
+      "ppg": 31.38,
+      "fp": 847.2,
+      "gap": 0.25,
+      "pts": 6.7
      },
      "l30": {
       "gp": 13,
-      "ppg": 33.21,
-      "fp": 431.7,
-      "gap": -0.5,
-      "pts": -6.5
+      "ppg": 32.39,
+      "fp": 421.1,
+      "gap": -0.15,
+      "pts": -1.9
      },
      "l14": {
       "gp": 5,
-      "ppg": 29.54,
-      "fp": 147.7,
-      "gap": -7.4,
-      "pts": -37.0
+      "ppg": 27.76,
+      "fp": 138.8,
+      "gap": -7.37,
+      "pts": -36.9
      }
     },
     "flags": [
@@ -2085,52 +2234,8 @@
      "Small sample"
     ],
     "small": true,
-    "pt": 0.05,
-    "mt": -0.06
-   },
-   {
-    "p": 5,
-    "pos": "G",
-    "line": "ALL",
-    "c": {
-     "forme": {
-      "gp": 10,
-      "ppg": 33.09,
-      "fp": 330.9,
-      "gap": 1.15,
-      "pts": 11.5
-     },
-     "season": {
-      "gp": 24,
-      "ppg": 34.28,
-      "fp": 822.7,
-      "gap": 2.34,
-      "pts": 56.1
-     },
-     "l30": {
-      "gp": 12,
-      "ppg": 32.36,
-      "fp": 388.3,
-      "gap": -1.35,
-      "pts": -16.2
-     },
-     "l14": {
-      "gp": 5,
-      "ppg": 30.1,
-      "fp": 150.5,
-      "gap": -6.84,
-      "pts": -34.2
-     }
-    },
-    "flags": [
-     "Poor performer"
-    ],
-    "notes": [
-     "Poor performer"
-    ],
-    "small": false,
-    "pt": -0.06,
-    "mt": -0.04
+    "pt": 0.03,
+    "mt": -0.11
    },
    {
     "p": 6,
@@ -2141,33 +2246,78 @@
       "gp": 15,
       "ppg": 46.11,
       "fp": 691.7,
-      "gap": 14.17,
-      "pts": 212.6
+      "gap": 14.98,
+      "pts": 224.8
      },
      "season": {
       "gp": 15,
       "ppg": 46.11,
       "fp": 691.7,
-      "gap": 14.17,
-      "pts": 212.6
+      "gap": 14.98,
+      "pts": 224.8
      },
      "l30": {
-      "gp": 4,
-      "ppg": 42.95,
-      "fp": 171.8,
-      "gap": 9.24,
-      "pts": 37.0
+      "gp": 3,
+      "ppg": 39.27,
+      "fp": 117.8,
+      "gap": 6.73,
+      "pts": 20.2
      },
      "l14": null
     },
     "flags": [],
     "notes": [],
     "small": false,
-    "pt": -0.07,
+    "pt": -0.15,
     "mt": null
    },
    {
     "p": 7,
+    "pos": "C",
+    "line": "ALL",
+    "c": {
+     "forme": {
+      "gp": 1,
+      "ppg": 41.7,
+      "fp": 41.7,
+      "gap": 10.57,
+      "pts": 10.6
+     },
+     "season": {
+      "gp": 24,
+      "ppg": 27.23,
+      "fp": 653.5,
+      "gap": -3.9,
+      "pts": -93.6
+     },
+     "l30": {
+      "gp": 11,
+      "ppg": 31.37,
+      "fp": 345.1,
+      "gap": -1.17,
+      "pts": -12.8
+     },
+     "l14": {
+      "gp": 4,
+      "ppg": 45.83,
+      "fp": 183.3,
+      "gap": 10.7,
+      "pts": 42.8
+     }
+    },
+    "flags": [
+     "Poor performer"
+    ],
+    "notes": [
+     "Poor performer",
+     "Small sample"
+    ],
+    "small": true,
+    "pt": 0.15,
+    "mt": 0.33
+   },
+   {
+    "p": 8,
     "pos": "G,F",
     "line": "ALL",
     "c": {
@@ -2175,29 +2325,29 @@
       "gp": 8,
       "ppg": 35.23,
       "fp": 281.8,
-      "gap": 3.29,
-      "pts": 26.3
+      "gap": 4.1,
+      "pts": 32.8
      },
      "season": {
       "gp": 8,
       "ppg": 35.23,
       "fp": 281.8,
-      "gap": 3.29,
-      "pts": 26.3
+      "gap": 4.1,
+      "pts": 32.8
      },
      "l30": {
       "gp": 8,
       "ppg": 35.23,
       "fp": 281.8,
-      "gap": 1.52,
-      "pts": 12.1
+      "gap": 2.69,
+      "pts": 21.5
      },
      "l14": {
       "gp": 4,
       "ppg": 42.12,
       "fp": 168.5,
-      "gap": 5.19,
-      "pts": 20.7
+      "gap": 6.99,
+      "pts": 28.0
      }
     },
     "flags": [],
@@ -2207,7 +2357,7 @@
     "mt": 0.12
    },
    {
-    "p": 8,
+    "p": 9,
     "pos": "C",
     "line": "ALL",
     "c": {
@@ -2215,8 +2365,8 @@
       "gp": 3,
       "ppg": 20.67,
       "fp": 62.0,
-      "gap": -11.27,
-      "pts": -33.8
+      "gap": -10.46,
+      "pts": -31.4
      },
      "season": null,
      "l30": null,
@@ -2231,7 +2381,7 @@
     "mt": null
    },
    {
-    "p": 9,
+    "p": 10,
     "pos": "F",
     "line": "ALL",
     "c": {
@@ -2239,8 +2389,8 @@
       "gp": 5,
       "ppg": 24.28,
       "fp": 121.4,
-      "gap": -7.66,
-      "pts": -38.3
+      "gap": -6.85,
+      "pts": -34.2
      },
      "season": null,
      "l30": null,
@@ -2253,7 +2403,7 @@
     "mt": null
    },
    {
-    "p": 10,
+    "p": 11,
     "pos": "C",
     "line": "ALL",
     "c": {
@@ -2261,8 +2411,8 @@
       "gp": 3,
       "ppg": 27.47,
       "fp": 82.4,
-      "gap": -4.47,
-      "pts": -13.4
+      "gap": -3.66,
+      "pts": -11.0
      },
      "season": null,
      "l30": null,
@@ -2277,7 +2427,7 @@
     "mt": null
    },
    {
-    "p": 11,
+    "p": 12,
     "pos": "F,C",
     "line": "ALL",
     "c": {
@@ -2285,8 +2435,8 @@
       "gp": 5,
       "ppg": 34.2,
       "fp": 171.0,
-      "gap": 2.26,
-      "pts": 11.3
+      "gap": 3.07,
+      "pts": 15.4
      },
      "season": null,
      "l30": null,
@@ -2299,7 +2449,7 @@
     "mt": null
    },
    {
-    "p": 12,
+    "p": 13,
     "pos": "G,F",
     "line": "ALL",
     "c": {
@@ -2307,32 +2457,8 @@
       "gp": 1,
       "ppg": 10.5,
       "fp": 10.5,
-      "gap": -21.44,
-      "pts": -21.4
-     },
-     "season": null,
-     "l30": null,
-     "l14": null
-    },
-    "flags": [],
-    "notes": [
-     "Small sample"
-    ],
-    "small": true,
-    "pt": null,
-    "mt": null
-   },
-   {
-    "p": 13,
-    "pos": "F",
-    "line": "ALL",
-    "c": {
-     "forme": {
-      "gp": 4,
-      "ppg": 27.1,
-      "fp": 108.4,
-      "gap": -4.84,
-      "pts": -19.4
+      "gap": -20.63,
+      "pts": -20.6
      },
      "season": null,
      "l30": null,
@@ -2348,15 +2474,15 @@
    },
    {
     "p": 14,
-    "pos": "G",
+    "pos": "F",
     "line": "ALL",
     "c": {
      "forme": {
-      "gp": 2,
-      "ppg": 31.35,
-      "fp": 62.7,
-      "gap": -0.59,
-      "pts": -1.2
+      "gp": 4,
+      "ppg": 27.1,
+      "fp": 108.4,
+      "gap": -4.03,
+      "pts": -16.1
      },
      "season": null,
      "l30": null,
@@ -2372,37 +2498,15 @@
    },
    {
     "p": 15,
-    "pos": "G,F",
-    "line": "ALL",
-    "c": {
-     "forme": {
-      "gp": 5,
-      "ppg": 31.52,
-      "fp": 157.6,
-      "gap": -0.42,
-      "pts": -2.1
-     },
-     "season": null,
-     "l30": null,
-     "l14": null
-    },
-    "flags": [],
-    "notes": [],
-    "small": false,
-    "pt": null,
-    "mt": null
-   },
-   {
-    "p": 16,
     "pos": "G",
     "line": "ALL",
     "c": {
      "forme": {
-      "gp": 3,
-      "ppg": 32.37,
-      "fp": 97.1,
-      "gap": 0.43,
-      "pts": 1.3
+      "gp": 2,
+      "ppg": 31.35,
+      "fp": 62.7,
+      "gap": 0.22,
+      "pts": 0.4
      },
      "season": null,
      "l30": null,
@@ -2417,16 +2521,38 @@
     "mt": null
    },
    {
-    "p": 17,
+    "p": 16,
     "pos": "G,F",
     "line": "ALL",
     "c": {
      "forme": {
-      "gp": 1,
-      "ppg": 28.4,
-      "fp": 28.4,
-      "gap": -3.54,
-      "pts": -3.5
+      "gp": 5,
+      "ppg": 31.52,
+      "fp": 157.6,
+      "gap": 0.39,
+      "pts": 2.0
+     },
+     "season": null,
+     "l30": null,
+     "l14": null
+    },
+    "flags": [],
+    "notes": [],
+    "small": false,
+    "pt": null,
+    "mt": null
+   },
+   {
+    "p": 17,
+    "pos": "G",
+    "line": "ALL",
+    "c": {
+     "forme": {
+      "gp": 3,
+      "ppg": 32.37,
+      "fp": 97.1,
+      "gap": 1.24,
+      "pts": 3.7
      },
      "season": null,
      "l30": null,
@@ -2442,15 +2568,15 @@
    },
    {
     "p": 18,
-    "pos": "C",
+    "pos": "G,F",
     "line": "ALL",
     "c": {
      "forme": {
-      "gp": 4,
-      "ppg": 28.48,
-      "fp": 113.9,
-      "gap": -3.46,
-      "pts": -13.9
+      "gp": 1,
+      "ppg": 28.4,
+      "fp": 28.4,
+      "gap": -2.73,
+      "pts": -2.7
      },
      "season": null,
      "l30": null,
@@ -2466,15 +2592,15 @@
    },
    {
     "p": 19,
-    "pos": "G",
+    "pos": "C",
     "line": "ALL",
     "c": {
      "forme": {
-      "gp": 1,
-      "ppg": 34.4,
-      "fp": 34.4,
-      "gap": 2.46,
-      "pts": 2.5
+      "gp": 4,
+      "ppg": 28.48,
+      "fp": 113.9,
+      "gap": -2.65,
+      "pts": -10.6
      },
      "season": null,
      "l30": null,
@@ -2490,6 +2616,30 @@
    },
    {
     "p": 20,
+    "pos": "G",
+    "line": "ALL",
+    "c": {
+     "forme": {
+      "gp": 1,
+      "ppg": 34.4,
+      "fp": 34.4,
+      "gap": 3.27,
+      "pts": 3.3
+     },
+     "season": null,
+     "l30": null,
+     "l14": null
+    },
+    "flags": [],
+    "notes": [
+     "Small sample"
+    ],
+    "small": true,
+    "pt": null,
+    "mt": null
+   },
+   {
+    "p": 21,
     "pos": "F",
     "line": "ALL",
     "c": {
@@ -2497,8 +2647,8 @@
       "gp": 1,
       "ppg": 15.6,
       "fp": 15.6,
-      "gap": -16.34,
-      "pts": -16.3
+      "gap": -15.53,
+      "pts": -15.5
      },
      "season": null,
      "l30": null,
@@ -2517,36 +2667,6 @@
  "fa": {
   "season": [
    {
-    "name": "Kyshawn George",
-    "team": "WAS",
-    "pos": [
-     "G",
-     "F"
-    ],
-    "tag": "Q",
-    "wv": false,
-    "own": 88.0,
-    "gp": 25,
-    "fp": 857.0,
-    "ppg": 34.28,
-    "mpg": 33.8,
-    "st": {
-     "PTS": 446.0,
-     "REB": 120.0,
-     "AST": 112.0,
-     "ST": 23.0,
-     "BLK": 33.0,
-     "TO": 69.0
-    },
-    "q": true,
-    "why": "",
-    "pool": [
-     "G",
-     "F",
-     "ALL"
-    ]
-   },
-   {
     "name": "Ayo Dosunmu",
     "team": "MIN",
     "pos": [
@@ -2554,16 +2674,16 @@
     ],
     "tag": "",
     "wv": false,
-    "own": 86.0,
-    "gp": 26,
-    "fp": 813.2,
-    "ppg": 31.28,
-    "mpg": 32.6,
+    "own": 87.0,
+    "gp": 27,
+    "fp": 842.0,
+    "ppg": 31.19,
+    "mpg": 32.8,
     "st": {
-     "PTS": 474.0,
-     "REB": 106.0,
-     "AST": 96.0,
-     "ST": 33.0,
+     "PTS": 492.0,
+     "REB": 110.0,
+     "AST": 98.0,
+     "ST": 34.0,
      "BLK": 9.0,
      "TO": 58.0
     },
@@ -2582,23 +2702,24 @@
     ],
     "tag": "",
     "wv": false,
-    "own": 87.0,
-    "gp": 24,
-    "fp": 736.8,
-    "ppg": 30.7,
-    "mpg": 28.9,
+    "own": 88.0,
+    "gp": 25,
+    "fp": 768.4,
+    "ppg": 30.74,
+    "mpg": 29.1,
     "st": {
-     "PTS": 346.0,
-     "REB": 164.0,
-     "AST": 72.0,
-     "ST": 23.0,
+     "PTS": 365.0,
+     "REB": 172.0,
+     "AST": 74.0,
+     "ST": 24.0,
      "BLK": 13.0,
-     "TO": 22.0
+     "TO": 25.0
     },
     "q": true,
     "why": "",
     "pool": [
-     "F"
+     "F",
+     "ALL"
     ]
    },
    {
@@ -2610,15 +2731,15 @@
     "tag": "",
     "wv": false,
     "own": 72.0,
-    "gp": 26,
-    "fp": 729.0,
-    "ppg": 28.04,
-    "mpg": 30.5,
+    "gp": 27,
+    "fp": 755.6,
+    "ppg": 27.99,
+    "mpg": 30.6,
     "st": {
-     "PTS": 363.0,
-     "REB": 150.0,
-     "AST": 50.0,
-     "ST": 28.0,
+     "PTS": 380.0,
+     "REB": 153.0,
+     "AST": 52.0,
+     "ST": 29.0,
      "BLK": 25.0,
      "TO": 48.0
     },
@@ -2635,17 +2756,17 @@
     "tag": "",
     "wv": false,
     "own": 86.0,
-    "gp": 24,
-    "fp": 719.2,
-    "ppg": 29.97,
-    "mpg": 25.3,
+    "gp": 25,
+    "fp": 747.8,
+    "ppg": 29.91,
+    "mpg": 25.4,
     "st": {
-     "PTS": 220.0,
-     "REB": 186.0,
-     "AST": 94.0,
-     "ST": 30.0,
-     "BLK": 29.0,
-     "TO": 42.0
+     "PTS": 225.0,
+     "REB": 194.0,
+     "AST": 98.0,
+     "ST": 31.0,
+     "BLK": 31.0,
+     "TO": 43.0
     },
     "q": true,
     "why": "",
@@ -2662,18 +2783,18 @@
     ],
     "tag": "",
     "wv": false,
-    "own": 82.0,
-    "gp": 26,
-    "fp": 711.2,
-    "ppg": 27.35,
+    "own": 83.0,
+    "gp": 27,
+    "fp": 742.1,
+    "ppg": 27.49,
     "mpg": 22.1,
     "st": {
-     "PTS": 316.0,
-     "REB": 186.0,
-     "AST": 54.0,
-     "ST": 24.0,
-     "BLK": 27.0,
-     "TO": 62.0
+     "PTS": 330.0,
+     "REB": 193.0,
+     "AST": 57.0,
+     "ST": 25.0,
+     "BLK": 28.0,
+     "TO": 64.0
     },
     "q": true,
     "why": "",
@@ -2687,18 +2808,18 @@
     ],
     "tag": "",
     "wv": false,
-    "own": 61.0,
-    "gp": 26,
-    "fp": 709.0,
+    "own": 64.0,
+    "gp": 27,
+    "fp": 736.2,
     "ppg": 27.27,
-    "mpg": 24.7,
+    "mpg": 25.1,
     "st": {
-     "PTS": 346.0,
-     "REB": 85.0,
-     "AST": 150.0,
-     "ST": 22.0,
+     "PTS": 358.0,
+     "REB": 86.0,
+     "AST": 156.0,
+     "ST": 25.0,
      "BLK": 4.0,
-     "TO": 42.0
+     "TO": 46.0
     },
     "q": true,
     "why": "",
@@ -2712,22 +2833,127 @@
     ],
     "tag": "",
     "wv": false,
-    "own": 70.0,
-    "gp": 25,
-    "fp": 703.8,
-    "ppg": 28.15,
-    "mpg": 32.0,
+    "own": 71.0,
+    "gp": 26,
+    "fp": 717.9,
+    "ppg": 27.61,
+    "mpg": 31.9,
     "st": {
-     "PTS": 358.0,
-     "REB": 139.0,
-     "AST": 68.0,
-     "ST": 24.0,
-     "BLK": 16.0,
-     "TO": 43.0
+     "PTS": 365.0,
+     "REB": 142.0,
+     "AST": 69.0,
+     "ST": 25.0,
+     "BLK": 17.0,
+     "TO": 47.0
     },
     "q": true,
     "why": "",
     "pool": []
+   },
+   {
+    "name": "Derrick White",
+    "team": "BOS",
+    "pos": [
+     "G"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 96.0,
+    "gp": 25,
+    "fp": 714.4,
+    "ppg": 28.58,
+    "mpg": 30.3,
+    "st": {
+     "PTS": 340.0,
+     "REB": 77.0,
+     "AST": 128.0,
+     "ST": 29.0,
+     "BLK": 14.0,
+     "TO": 39.0
+    },
+    "q": true,
+    "why": "",
+    "pool": [
+     "G"
+    ]
+   },
+   {
+    "name": "Rudy Gobert",
+    "team": "MIN",
+    "pos": [
+     "C"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 87.0,
+    "gp": 25,
+    "fp": 703.7,
+    "ppg": 28.15,
+    "mpg": 30.4,
+    "st": {
+     "PTS": 220.0,
+     "REB": 256.0,
+     "AST": 51.0,
+     "ST": 15.0,
+     "BLK": 28.0,
+     "TO": 29.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
+    "name": "Saddiq Bey",
+    "team": "NOP",
+    "pos": [
+     "F"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 58.0,
+    "gp": 27,
+    "fp": 697.3,
+    "ppg": 25.83,
+    "mpg": 29.5,
+    "st": {
+     "PTS": 384.0,
+     "REB": 119.0,
+     "AST": 69.0,
+     "ST": 23.0,
+     "BLK": 7.0,
+     "TO": 23.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
+    "name": "Brandin Podziemski",
+    "team": "GSW",
+    "pos": [
+     "G"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 82.0,
+    "gp": 23,
+    "fp": 696.9,
+    "ppg": 30.3,
+    "mpg": 33.0,
+    "st": {
+     "PTS": 376.0,
+     "REB": 112.0,
+     "AST": 89.0,
+     "ST": 22.0,
+     "BLK": 9.0,
+     "TO": 40.0
+    },
+    "q": true,
+    "why": "",
+    "pool": [
+     "G",
+     "ALL"
+    ]
    },
    {
     "name": "Ajay Mitchell",
@@ -2738,7 +2964,7 @@
     ],
     "tag": "",
     "wv": false,
-    "own": 85.0,
+    "own": 84.0,
     "gp": 23,
     "fp": 696.6,
     "ppg": 30.29,
@@ -2764,9 +2990,9 @@
     "pos": [
      "C"
     ],
-    "tag": "O",
+    "tag": "Q",
     "wv": false,
-    "own": 84.0,
+    "own": 83.0,
     "gp": 24,
     "fp": 695.9,
     "ppg": 29.0,
@@ -2786,109 +3012,6 @@
     ]
    },
    {
-    "name": "Saddiq Bey",
-    "team": "NOP",
-    "pos": [
-     "F"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 60.0,
-    "gp": 26,
-    "fp": 685.2,
-    "ppg": 26.35,
-    "mpg": 29.7,
-    "st": {
-     "PTS": 379.0,
-     "REB": 116.0,
-     "AST": 68.0,
-     "ST": 22.0,
-     "BLK": 7.0,
-     "TO": 22.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
-    "name": "Brandin Podziemski",
-    "team": "GSW",
-    "pos": [
-     "G"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 82.0,
-    "gp": 22,
-    "fp": 683.2,
-    "ppg": 31.05,
-    "mpg": 33.1,
-    "st": {
-     "PTS": 372.0,
-     "REB": 106.0,
-     "AST": 84.0,
-     "ST": 22.0,
-     "BLK": 9.0,
-     "TO": 35.0
-    },
-    "q": true,
-    "why": "",
-    "pool": [
-     "G",
-     "ALL"
-    ]
-   },
-   {
-    "name": "Derrick White",
-    "team": "BOS",
-    "pos": [
-     "G"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 96.0,
-    "gp": 24,
-    "fp": 672.1,
-    "ppg": 28.0,
-    "mpg": 30.2,
-    "st": {
-     "PTS": 317.0,
-     "REB": 73.0,
-     "AST": 119.0,
-     "ST": 28.0,
-     "BLK": 14.0,
-     "TO": 37.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
-    "name": "Rudy Gobert",
-    "team": "MIN",
-    "pos": [
-     "C"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 87.0,
-    "gp": 24,
-    "fp": 669.3,
-    "ppg": 27.89,
-    "mpg": 30.1,
-    "st": {
-     "PTS": 211.0,
-     "REB": 244.0,
-     "AST": 49.0,
-     "ST": 15.0,
-     "BLK": 25.0,
-     "TO": 28.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
     "name": "Wendell Carter Jr.",
     "team": "ORL",
     "pos": [
@@ -2897,22 +3020,127 @@
     "tag": "",
     "wv": false,
     "own": 76.0,
-    "gp": 23,
-    "fp": 668.3,
-    "ppg": 29.06,
-    "mpg": 32.2,
+    "gp": 24,
+    "fp": 684.7,
+    "ppg": 28.53,
+    "mpg": 31.9,
     "st": {
-     "PTS": 285.0,
-     "REB": 204.0,
+     "PTS": 292.0,
+     "REB": 211.0,
      "AST": 35.0,
-     "ST": 21.0,
+     "ST": 22.0,
      "BLK": 19.0,
-     "TO": 34.0
+     "TO": 36.0
     },
     "q": true,
     "why": "",
     "pool": [
      "C"
+    ]
+   },
+   {
+    "name": "Daniss Jenkins",
+    "team": "DET",
+    "pos": [
+     "G"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 60.0,
+    "gp": 25,
+    "fp": 674.3,
+    "ppg": 26.97,
+    "mpg": 31.5,
+    "st": {
+     "PTS": 376.0,
+     "REB": 84.0,
+     "AST": 109.0,
+     "ST": 25.0,
+     "BLK": 2.0,
+     "TO": 47.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
+    "name": "Brayden Burries",
+    "team": "MIL",
+    "pos": [
+     "G"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 39.0,
+    "gp": 27,
+    "fp": 666.7,
+    "ppg": 24.69,
+    "mpg": 23.5,
+    "st": {
+     "PTS": 324.0,
+     "REB": 151.0,
+     "AST": 73.0,
+     "ST": 26.0,
+     "BLK": 4.0,
+     "TO": 38.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
+    "name": "Matas Buzelis",
+    "team": "CHI",
+    "pos": [
+     "F"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 90.0,
+    "gp": 25,
+    "fp": 663.4,
+    "ppg": 26.54,
+    "mpg": 28.4,
+    "st": {
+     "PTS": 393.0,
+     "REB": 122.0,
+     "AST": 48.0,
+     "ST": 10.0,
+     "BLK": 25.0,
+     "TO": 53.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
+    "name": "Moussa Diabaté",
+    "team": "CHA",
+    "pos": [
+     "F",
+     "C"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 75.0,
+    "gp": 21,
+    "fp": 660.8,
+    "ppg": 31.47,
+    "mpg": 30.6,
+    "st": {
+     "PTS": 221.0,
+     "REB": 224.0,
+     "AST": 48.0,
+     "ST": 26.0,
+     "BLK": 20.0,
+     "TO": 39.0
+    },
+    "q": true,
+    "why": "",
+    "pool": [
+     "F",
+     "C",
+     "ALL"
     ]
    },
    {
@@ -2942,83 +3170,38 @@
     "pool": []
    },
    {
-    "name": "Daniss Jenkins",
-    "team": "DET",
+    "name": "Anthony Black",
+    "team": "ORL",
     "pos": [
-     "G"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 58.0,
-    "gp": 24,
-    "fp": 650.4,
-    "ppg": 27.1,
-    "mpg": 31.3,
-    "st": {
-     "PTS": 355.0,
-     "REB": 82.0,
-     "AST": 106.0,
-     "ST": 25.0,
-     "BLK": 2.0,
-     "TO": 43.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
-    "name": "Matas Buzelis",
-    "team": "CHI",
-    "pos": [
+     "G",
      "F"
     ],
     "tag": "",
     "wv": false,
-    "own": 90.0,
-    "gp": 24,
-    "fp": 638.4,
-    "ppg": 26.6,
-    "mpg": 28.7,
+    "own": 72.0,
+    "gp": 20,
+    "fp": 642.6,
+    "ppg": 32.13,
+    "mpg": 31.2,
     "st": {
-     "PTS": 381.0,
-     "REB": 117.0,
-     "AST": 48.0,
-     "ST": 10.0,
-     "BLK": 22.0,
-     "TO": 51.0
+     "PTS": 281.0,
+     "REB": 103.0,
+     "AST": 108.0,
+     "ST": 31.0,
+     "BLK": 13.0,
+     "TO": 56.0
     },
     "q": true,
     "why": "",
-    "pool": []
+    "pool": [
+     "G",
+     "F",
+     "ALL"
+    ]
    },
    {
-    "name": "Brayden Burries",
-    "team": "MIL",
-    "pos": [
-     "G"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 37.0,
-    "gp": 26,
-    "fp": 633.5,
-    "ppg": 24.37,
-    "mpg": 23.4,
-    "st": {
-     "PTS": 303.0,
-     "REB": 145.0,
-     "AST": 69.0,
-     "ST": 26.0,
-     "BLK": 4.0,
-     "TO": 37.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
-    "name": "Moussa Diabaté",
-    "team": "CHA",
+    "name": "Jalen Smith",
+    "team": "CHI",
     "pos": [
      "F",
      "C"
@@ -3026,25 +3209,125 @@
     "tag": "",
     "wv": false,
     "own": 74.0,
-    "gp": 20,
-    "fp": 623.6,
-    "ppg": 31.18,
-    "mpg": 30.8,
+    "gp": 22,
+    "fp": 633.9,
+    "ppg": 28.81,
+    "mpg": 25.5,
     "st": {
-     "PTS": 211.0,
-     "REB": 208.0,
-     "AST": 46.0,
-     "ST": 26.0,
-     "BLK": 18.0,
-     "TO": 38.0
+     "PTS": 283.0,
+     "REB": 167.0,
+     "AST": 53.0,
+     "ST": 15.0,
+     "BLK": 19.0,
+     "TO": 31.0
     },
     "q": true,
     "why": "",
     "pool": [
      "F",
-     "C",
-     "ALL"
+     "C"
     ]
+   },
+   {
+    "name": "Dillon Brooks",
+    "team": "PHX",
+    "pos": [
+     "F"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 53.0,
+    "gp": 25,
+    "fp": 628.1,
+    "ppg": 25.12,
+    "mpg": 29.8,
+    "st": {
+     "PTS": 434.0,
+     "REB": 88.0,
+     "AST": 59.0,
+     "ST": 13.0,
+     "BLK": 2.0,
+     "TO": 45.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
+    "name": "Alex Sarr",
+    "team": "WAS",
+    "pos": [
+     "C"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 87.0,
+    "gp": 25,
+    "fp": 622.7,
+    "ppg": 24.91,
+    "mpg": 26.4,
+    "st": {
+     "PTS": 258.0,
+     "REB": 151.0,
+     "AST": 41.0,
+     "ST": 17.0,
+     "BLK": 33.0,
+     "TO": 28.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
+    "name": "Tari Eason",
+    "team": "HOU",
+    "pos": [
+     "G",
+     "F"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 34.0,
+    "gp": 26,
+    "fp": 622.4,
+    "ppg": 23.94,
+    "mpg": 24.0,
+    "st": {
+     "PTS": 268.0,
+     "REB": 152.0,
+     "AST": 42.0,
+     "ST": 24.0,
+     "BLK": 25.0,
+     "TO": 38.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
+    "name": "Ryan Rollins",
+    "team": "MIL",
+    "pos": [
+     "G"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 77.0,
+    "gp": 25,
+    "fp": 622.3,
+    "ppg": 24.89,
+    "mpg": 25.2,
+    "st": {
+     "PTS": 287.0,
+     "REB": 104.0,
+     "AST": 103.0,
+     "ST": 29.0,
+     "BLK": 8.0,
+     "TO": 55.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
    },
    {
     "name": "Jaime Jaquez Jr.",
@@ -3053,7 +3336,7 @@
      "G",
      "F"
     ],
-    "tag": "",
+    "tag": "Q",
     "wv": false,
     "own": 63.0,
     "gp": 24,
@@ -3073,53 +3356,25 @@
     "pool": []
    },
    {
-    "name": "Jalen Smith",
-    "team": "CHI",
+    "name": "Bones Hyland",
+    "team": "MIN",
     "pos": [
-     "F",
-     "C"
+     "G"
     ],
     "tag": "",
     "wv": false,
-    "own": 74.0,
-    "gp": 21,
-    "fp": 612.0,
-    "ppg": 29.14,
-    "mpg": 25.4,
+    "own": 43.0,
+    "gp": 27,
+    "fp": 611.7,
+    "ppg": 22.66,
+    "mpg": 17.9,
     "st": {
-     "PTS": 279.0,
-     "REB": 160.0,
-     "AST": 50.0,
-     "ST": 13.0,
-     "BLK": 19.0,
-     "TO": 30.0
-    },
-    "q": true,
-    "why": "",
-    "pool": [
-     "C"
-    ]
-   },
-   {
-    "name": "Daniel Gafford",
-    "team": "DAL",
-    "pos": [
-     "C"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 54.0,
-    "gp": 23,
-    "fp": 611.8,
-    "ppg": 26.6,
-    "mpg": 23.4,
-    "st": {
-     "PTS": 230.0,
-     "REB": 134.0,
-     "AST": 48.0,
+     "PTS": 349.0,
+     "REB": 61.0,
+     "AST": 91.0,
      "ST": 23.0,
-     "BLK": 37.0,
-     "TO": 31.0
+     "BLK": 8.0,
+     "TO": 40.0
     },
     "q": true,
     "why": "",
@@ -3133,7 +3388,7 @@
     ],
     "tag": "O",
     "wv": false,
-    "own": 88.0,
+    "own": 87.0,
     "gp": 22,
     "fp": 610.3,
     "ppg": 27.74,
@@ -3177,25 +3432,25 @@
     "pool": []
    },
    {
-    "name": "Dillon Brooks",
-    "team": "PHX",
+    "name": "Mikal Bridges",
+    "team": "NYK",
     "pos": [
      "F"
     ],
     "tag": "",
     "wv": false,
-    "own": 51.0,
-    "gp": 24,
-    "fp": 604.7,
-    "ppg": 25.2,
-    "mpg": 29.8,
+    "own": 80.0,
+    "gp": 26,
+    "fp": 606.4,
+    "ppg": 23.32,
+    "mpg": 29.4,
     "st": {
-     "PTS": 418.0,
-     "REB": 86.0,
-     "AST": 55.0,
-     "ST": 13.0,
-     "BLK": 2.0,
-     "TO": 44.0
+     "PTS": 289.0,
+     "REB": 97.0,
+     "AST": 72.0,
+     "ST": 26.0,
+     "BLK": 16.0,
+     "TO": 33.0
     },
     "q": true,
     "why": "",
@@ -3209,7 +3464,7 @@
     ],
     "tag": "O",
     "wv": false,
-    "own": 66.0,
+    "own": 64.0,
     "gp": 22,
     "fp": 603.8,
     "ppg": 27.45,
@@ -3227,6 +3482,31 @@
     "pool": []
    },
    {
+    "name": "Jakob Poeltl",
+    "team": "TOR",
+    "pos": [
+     "C"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 61.0,
+    "gp": 23,
+    "fp": 603.4,
+    "ppg": 26.23,
+    "mpg": 26.2,
+    "st": {
+     "PTS": 232.0,
+     "REB": 172.0,
+     "AST": 42.0,
+     "ST": 24.0,
+     "BLK": 21.0,
+     "TO": 33.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
     "name": "Brook Lopez",
     "team": "LAC",
     "pos": [
@@ -3234,7 +3514,7 @@
     ],
     "tag": "",
     "wv": false,
-    "own": 48.0,
+    "own": 44.0,
     "gp": 24,
     "fp": 601.8,
     "ppg": 25.07,
@@ -3252,44 +3532,14 @@
     "pool": []
    },
    {
-    "name": "Anthony Black",
-    "team": "ORL",
-    "pos": [
-     "G",
-     "F"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 71.0,
-    "gp": 19,
-    "fp": 600.0,
-    "ppg": 31.58,
-    "mpg": 31.2,
-    "st": {
-     "PTS": 255.0,
-     "REB": 100.0,
-     "AST": 100.0,
-     "ST": 30.0,
-     "BLK": 13.0,
-     "TO": 54.0
-    },
-    "q": true,
-    "why": "",
-    "pool": [
-     "G",
-     "F",
-     "ALL"
-    ]
-   },
-   {
     "name": "Fred VanVleet",
     "team": "HOU",
     "pos": [
      "G"
     ],
-    "tag": "",
+    "tag": "Q",
     "wv": false,
-    "own": 72.0,
+    "own": 71.0,
     "gp": 21,
     "fp": 598.0,
     "ppg": 28.48,
@@ -3312,7 +3562,7 @@
     "pos": [
      "F"
     ],
-    "tag": "",
+    "tag": "Q",
     "wv": false,
     "own": 67.0,
     "gp": 25,
@@ -3332,50 +3582,102 @@
     "pool": []
    },
    {
-    "name": "Alex Sarr",
-    "team": "WAS",
+    "name": "P.J. Washington",
+    "team": "DAL",
     "pos": [
+     "F",
      "C"
     ],
-    "tag": "",
+    "tag": "Q",
     "wv": false,
-    "own": 87.0,
-    "gp": 24,
-    "fp": 591.9,
-    "ppg": 24.66,
-    "mpg": 26.2,
+    "own": 60.0,
+    "gp": 22,
+    "fp": 597.4,
+    "ppg": 27.15,
+    "mpg": 30.4,
     "st": {
-     "PTS": 241.0,
+     "PTS": 308.0,
      "REB": 147.0,
-     "AST": 39.0,
+     "AST": 26.0,
      "ST": 17.0,
-     "BLK": 31.0,
-     "TO": 28.0
+     "BLK": 19.0,
+     "TO": 34.0
     },
     "q": true,
     "why": "",
     "pool": []
    },
    {
-    "name": "Jakob Poeltl",
-    "team": "TOR",
+    "name": "Tre Jones",
+    "team": "CHI",
+    "pos": [
+     "G"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 35.0,
+    "gp": 25,
+    "fp": 595.2,
+    "ppg": 23.81,
+    "mpg": 20.5,
+    "st": {
+     "PTS": 298.0,
+     "REB": 61.0,
+     "AST": 108.0,
+     "ST": 26.0,
+     "BLK": 6.0,
+     "TO": 34.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
+    "name": "Aaron Wiggins",
+    "team": "ATL",
+    "pos": [
+     "G",
+     "F"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 37.0,
+    "gp": 25,
+    "fp": 591.0,
+    "ppg": 23.64,
+    "mpg": 26.2,
+    "st": {
+     "PTS": 354.0,
+     "REB": 85.0,
+     "AST": 56.0,
+     "ST": 23.0,
+     "BLK": 7.0,
+     "TO": 39.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
+    "name": "Neemias Queta",
+    "team": "BOS",
     "pos": [
      "C"
     ],
     "tag": "",
     "wv": false,
-    "own": 60.0,
-    "gp": 22,
-    "fp": 591.2,
-    "ppg": 26.87,
-    "mpg": 26.1,
+    "own": 63.0,
+    "gp": 24,
+    "fp": 589.8,
+    "ppg": 24.57,
+    "mpg": 23.7,
     "st": {
-     "PTS": 222.0,
-     "REB": 171.0,
-     "AST": 42.0,
-     "ST": 23.0,
-     "BLK": 21.0,
-     "TO": 31.0
+     "PTS": 259.0,
+     "REB": 174.0,
+     "AST": 48.0,
+     "ST": 8.0,
+     "BLK": 24.0,
+     "TO": 46.0
     },
     "q": true,
     "why": "",
@@ -3389,7 +3691,7 @@
     ],
     "tag": "",
     "wv": false,
-    "own": 72.0,
+    "own": 71.0,
     "gp": 21,
     "fp": 586.5,
     "ppg": 27.93,
@@ -3407,31 +3709,6 @@
     "pool": []
    },
    {
-    "name": "Ryan Rollins",
-    "team": "MIL",
-    "pos": [
-     "G"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 78.0,
-    "gp": 24,
-    "fp": 584.7,
-    "ppg": 24.36,
-    "mpg": 24.9,
-    "st": {
-     "PTS": 263.0,
-     "REB": 101.0,
-     "AST": 99.0,
-     "ST": 27.0,
-     "BLK": 8.0,
-     "TO": 53.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
     "name": "Paul Reed",
     "team": "DET",
     "pos": [
@@ -3440,7 +3717,7 @@
     ],
     "tag": "O",
     "wv": false,
-    "own": 43.0,
+    "own": 41.0,
     "gp": 21,
     "fp": 582.8,
     "ppg": 27.75,
@@ -3463,9 +3740,9 @@
     "pos": [
      "G"
     ],
-    "tag": "O",
+    "tag": "Q",
     "wv": false,
-    "own": 83.0,
+    "own": 82.0,
     "gp": 24,
     "fp": 582.3,
     "ppg": 24.26,
@@ -3483,126 +3760,50 @@
     "pool": []
    },
    {
-    "name": "Tari Eason",
-    "team": "HOU",
-    "pos": [
-     "G",
-     "F"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 34.0,
-    "gp": 25,
-    "fp": 579.5,
-    "ppg": 23.18,
-    "mpg": 23.5,
-    "st": {
-     "PTS": 252.0,
-     "REB": 145.0,
-     "AST": 39.0,
-     "ST": 22.0,
-     "BLK": 22.0,
-     "TO": 37.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
-    "name": "Tre Jones",
-    "team": "CHI",
+    "name": "Collin Gillespie",
+    "team": "PHX",
     "pos": [
      "G"
     ],
-    "tag": "",
+    "tag": "Q",
     "wv": false,
-    "own": 35.0,
-    "gp": 24,
-    "fp": 570.6,
-    "ppg": 23.78,
-    "mpg": 20.6,
-    "st": {
-     "PTS": 285.0,
-     "REB": 58.0,
-     "AST": 104.0,
-     "ST": 26.0,
-     "BLK": 5.0,
-     "TO": 33.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
-    "name": "Bones Hyland",
-    "team": "MIN",
-    "pos": [
-     "G"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 40.0,
-    "gp": 26,
-    "fp": 570.6,
-    "ppg": 21.95,
-    "mpg": 17.6,
-    "st": {
-     "PTS": 329.0,
-     "REB": 53.0,
-     "AST": 86.0,
-     "ST": 21.0,
-     "BLK": 8.0,
-     "TO": 38.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
-    "name": "Mikal Bridges",
-    "team": "NYK",
-    "pos": [
-     "F"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 79.0,
+    "own": 39.0,
     "gp": 25,
-    "fp": 570.3,
-    "ppg": 22.81,
-    "mpg": 28.9,
+    "fp": 575.4,
+    "ppg": 23.02,
+    "mpg": 25.6,
     "st": {
-     "PTS": 259.0,
-     "REB": 94.0,
-     "AST": 69.0,
-     "ST": 26.0,
-     "BLK": 16.0,
-     "TO": 31.0
+     "PTS": 261.0,
+     "REB": 82.0,
+     "AST": 98.0,
+     "ST": 35.0,
+     "BLK": 2.0,
+     "TO": 42.0
     },
     "q": true,
     "why": "",
     "pool": []
    },
    {
-    "name": "Aaron Wiggins",
-    "team": "ATL",
+    "name": "John Collins",
+    "team": "DET",
     "pos": [
-     "G",
-     "F"
+     "F",
+     "C"
     ],
     "tag": "",
     "wv": false,
-    "own": 36.0,
-    "gp": 24,
-    "fp": 569.8,
-    "ppg": 23.74,
-    "mpg": 26.2,
+    "own": 70.0,
+    "gp": 25,
+    "fp": 575.2,
+    "ppg": 23.01,
+    "mpg": 25.6,
     "st": {
-     "PTS": 336.0,
-     "REB": 84.0,
-     "AST": 54.0,
-     "ST": 22.0,
-     "BLK": 7.0,
+     "PTS": 306.0,
+     "REB": 131.0,
+     "AST": 20.0,
+     "ST": 18.0,
+     "BLK": 21.0,
      "TO": 35.0
     },
     "q": true,
@@ -3610,26 +3811,76 @@
     "pool": []
    },
    {
-    "name": "P.J. Washington",
-    "team": "DAL",
+    "name": "Jalen Green",
+    "team": "NOP",
     "pos": [
-     "F",
+     "G",
+     "F"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 63.0,
+    "gp": 24,
+    "fp": 573.9,
+    "ppg": 23.91,
+    "mpg": 27.5,
+    "st": {
+     "PTS": 317.0,
+     "REB": 87.0,
+     "AST": 71.0,
+     "ST": 22.0,
+     "BLK": 10.0,
+     "TO": 50.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
+    "name": "Jaxson Hayes",
+    "team": "UTA",
+    "pos": [
      "C"
     ],
     "tag": "",
     "wv": false,
-    "own": 59.0,
-    "gp": 21,
-    "fp": 566.5,
-    "ppg": 26.98,
-    "mpg": 30.6,
+    "own": 22.0,
+    "gp": 23,
+    "fp": 573.0,
+    "ppg": 24.91,
+    "mpg": 23.6,
     "st": {
-     "PTS": 294.0,
-     "REB": 140.0,
-     "AST": 25.0,
-     "ST": 15.0,
-     "BLK": 18.0,
-     "TO": 32.0
+     "PTS": 231.0,
+     "REB": 150.0,
+     "AST": 40.0,
+     "ST": 18.0,
+     "BLK": 26.0,
+     "TO": 30.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
+    "name": "De'Anthony Melton",
+    "team": "GSW",
+    "pos": [
+     "G"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 19.0,
+    "gp": 24,
+    "fp": 570.0,
+    "ppg": 23.75,
+    "mpg": 23.2,
+    "st": {
+     "PTS": 240.0,
+     "REB": 90.0,
+     "AST": 76.0,
+     "ST": 37.0,
+     "BLK": 14.0,
+     "TO": 45.0
     },
     "q": true,
     "why": "",
@@ -3661,32 +3912,6 @@
     "pool": []
    },
    {
-    "name": "John Collins",
-    "team": "DET",
-    "pos": [
-     "F",
-     "C"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 69.0,
-    "gp": 24,
-    "fp": 564.0,
-    "ppg": 23.5,
-    "mpg": 25.9,
-    "st": {
-     "PTS": 298.0,
-     "REB": 130.0,
-     "AST": 18.0,
-     "ST": 18.0,
-     "BLK": 20.0,
-     "TO": 31.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
     "name": "Julian Champagnie",
     "team": "SAS",
     "pos": [
@@ -3694,7 +3919,7 @@
     ],
     "tag": "",
     "wv": false,
-    "own": 32.0,
+    "own": 31.0,
     "gp": 26,
     "fp": 563.6,
     "ppg": 21.68,
@@ -3719,7 +3944,7 @@
     ],
     "tag": "",
     "wv": false,
-    "own": 63.0,
+    "own": 62.0,
     "gp": 21,
     "fp": 561.4,
     "ppg": 26.73,
@@ -3735,81 +3960,6 @@
     "q": true,
     "why": "",
     "pool": []
-   },
-   {
-    "name": "Neemias Queta",
-    "team": "BOS",
-    "pos": [
-     "C"
-    ],
-    "tag": "O",
-    "wv": false,
-    "own": 63.0,
-    "gp": 23,
-    "fp": 559.4,
-    "ppg": 24.32,
-    "mpg": 23.6,
-    "st": {
-     "PTS": 242.0,
-     "REB": 167.0,
-     "AST": 44.0,
-     "ST": 8.0,
-     "BLK": 24.0,
-     "TO": 45.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
-    "name": "Kyle Kuzma",
-    "team": "MIL",
-    "pos": [
-     "F"
-    ],
-    "tag": "Q",
-    "wv": false,
-    "own": 23.0,
-    "gp": 23,
-    "fp": 551.3,
-    "ppg": 23.97,
-    "mpg": 27.4,
-    "st": {
-     "PTS": 293.0,
-     "REB": 114.0,
-     "AST": 53.0,
-     "ST": 16.0,
-     "BLK": 10.0,
-     "TO": 36.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
-    "name": "Kelly Oubre Jr.",
-    "team": "IND",
-    "pos": [
-     "F"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 39.0,
-    "gp": 23,
-    "fp": 545.5,
-    "ppg": 23.72,
-    "mpg": 26.0,
-    "st": {
-     "PTS": 293.0,
-     "REB": 85.0,
-     "AST": 25.0,
-     "ST": 22.0,
-     "BLK": 22.0,
-     "TO": 19.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
    }
   ],
   "l30": [
@@ -3821,53 +3971,23 @@
     ],
     "tag": "",
     "wv": false,
-    "own": 61.0,
+    "own": 64.0,
     "gp": 14,
-    "fp": 448.4,
-    "ppg": 32.03,
+    "fp": 442.4,
+    "ppg": 31.6,
     "mpg": 28.9,
     "st": {
-     "PTS": 230.0,
+     "PTS": 225.0,
      "REB": 47.0,
-     "AST": 92.0,
-     "ST": 13.0,
+     "AST": 90.0,
+     "ST": 14.0,
      "BLK": 3.0,
-     "TO": 24.0
+     "TO": 25.0
     },
     "q": true,
     "why": "",
     "pool": [
      "G",
-     "ALL"
-    ]
-   },
-   {
-    "name": "Kyshawn George",
-    "team": "WAS",
-    "pos": [
-     "G",
-     "F"
-    ],
-    "tag": "Q",
-    "wv": false,
-    "own": 88.0,
-    "gp": 12,
-    "fp": 433.4,
-    "ppg": 36.12,
-    "mpg": 34.8,
-    "st": {
-     "PTS": 210.0,
-     "REB": 62.0,
-     "AST": 50.0,
-     "ST": 17.0,
-     "BLK": 17.0,
-     "TO": 28.0
-    },
-    "q": true,
-    "why": "",
-    "pool": [
-     "G",
-     "F",
      "ALL"
     ]
    },
@@ -3879,18 +3999,18 @@
     ],
     "tag": "",
     "wv": false,
-    "own": 86.0,
+    "own": 87.0,
     "gp": 14,
-    "fp": 424.5,
-    "ppg": 30.32,
-    "mpg": 34.1,
+    "fp": 417.5,
+    "ppg": 29.82,
+    "mpg": 34.4,
     "st": {
-     "PTS": 257.0,
+     "PTS": 251.0,
      "REB": 50.0,
-     "AST": 51.0,
-     "ST": 18.0,
+     "AST": 53.0,
+     "ST": 16.0,
      "BLK": 3.0,
-     "TO": 32.0
+     "TO": 30.0
     },
     "q": true,
     "why": "",
@@ -3908,16 +4028,16 @@
     "wv": false,
     "own": 86.0,
     "gp": 13,
-    "fp": 422.7,
-    "ppg": 32.52,
-    "mpg": 27.1,
+    "fp": 413.6,
+    "ppg": 31.82,
+    "mpg": 27.0,
     "st": {
-     "PTS": 130.0,
-     "REB": 111.0,
-     "AST": 49.0,
+     "PTS": 119.0,
+     "REB": 108.0,
+     "AST": 48.0,
      "ST": 22.0,
-     "BLK": 13.0,
-     "TO": 19.0
+     "BLK": 15.0,
+     "TO": 18.0
     },
     "q": true,
     "why": "",
@@ -3925,6 +4045,161 @@
      "C",
      "ALL"
     ]
+   },
+   {
+    "name": "Brayden Burries",
+    "team": "MIL",
+    "pos": [
+     "G"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 39.0,
+    "gp": 14,
+    "fp": 409.8,
+    "ppg": 29.27,
+    "mpg": 25.4,
+    "st": {
+     "PTS": 205.0,
+     "REB": 84.0,
+     "AST": 44.0,
+     "ST": 19.0,
+     "BLK": 2.0,
+     "TO": 25.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
+    "name": "Miles Bridges",
+    "team": "PHX",
+    "pos": [
+     "F"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 88.0,
+    "gp": 14,
+    "fp": 407.4,
+    "ppg": 29.1,
+    "mpg": 28.7,
+    "st": {
+     "PTS": 204.0,
+     "REB": 92.0,
+     "AST": 40.0,
+     "ST": 12.0,
+     "BLK": 5.0,
+     "TO": 18.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
+    "name": "Coby White",
+    "team": "CHA",
+    "pos": [
+     "G"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 86.0,
+    "gp": 12,
+    "fp": 405.8,
+    "ppg": 33.82,
+    "mpg": 28.7,
+    "st": {
+     "PTS": 255.0,
+     "REB": 34.0,
+     "AST": 58.0,
+     "ST": 14.0,
+     "BLK": 5.0,
+     "TO": 34.0
+    },
+    "q": true,
+    "why": "",
+    "pool": [
+     "G",
+     "ALL"
+    ]
+   },
+   {
+    "name": "Mikal Bridges",
+    "team": "NYK",
+    "pos": [
+     "F"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 80.0,
+    "gp": 14,
+    "fp": 396.8,
+    "ppg": 28.34,
+    "mpg": 33.4,
+    "st": {
+     "PTS": 206.0,
+     "REB": 59.0,
+     "AST": 46.0,
+     "ST": 14.0,
+     "BLK": 10.0,
+     "TO": 21.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
+    "name": "Rudy Gobert",
+    "team": "MIN",
+    "pos": [
+     "C"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 87.0,
+    "gp": 13,
+    "fp": 388.8,
+    "ppg": 29.91,
+    "mpg": 31.4,
+    "st": {
+     "PTS": 132.0,
+     "REB": 119.0,
+     "AST": 32.0,
+     "ST": 11.0,
+     "BLK": 16.0,
+     "TO": 15.0
+    },
+    "q": true,
+    "why": "",
+    "pool": [
+     "C"
+    ]
+   },
+   {
+    "name": "Ace Bailey",
+    "team": "UTA",
+    "pos": [
+     "F"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 72.0,
+    "gp": 14,
+    "fp": 384.0,
+    "ppg": 27.43,
+    "mpg": 29.9,
+    "st": {
+     "PTS": 199.0,
+     "REB": 70.0,
+     "AST": 28.0,
+     "ST": 20.0,
+     "BLK": 8.0,
+     "TO": 25.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
    },
    {
     "name": "Matas Buzelis",
@@ -3936,21 +4211,48 @@
     "wv": false,
     "own": 90.0,
     "gp": 13,
-    "fp": 388.6,
-    "ppg": 29.89,
-    "mpg": 30.4,
+    "fp": 383.8,
+    "ppg": 29.52,
+    "mpg": 29.9,
     "st": {
-     "PTS": 235.0,
-     "REB": 68.0,
-     "AST": 26.0,
+     "PTS": 229.0,
+     "REB": 64.0,
+     "AST": 24.0,
      "ST": 5.0,
-     "BLK": 13.0,
+     "BLK": 16.0,
      "TO": 21.0
     },
     "q": true,
     "why": "",
     "pool": [
      "F"
+    ]
+   },
+   {
+    "name": "Jakob Poeltl",
+    "team": "TOR",
+    "pos": [
+     "C"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 61.0,
+    "gp": 13,
+    "fp": 383.2,
+    "ppg": 29.48,
+    "mpg": 27.9,
+    "st": {
+     "PTS": 149.0,
+     "REB": 106.0,
+     "AST": 28.0,
+     "ST": 16.0,
+     "BLK": 13.0,
+     "TO": 22.0
+    },
+    "q": true,
+    "why": "",
+    "pool": [
+     "C"
     ]
    },
    {
@@ -3982,29 +4284,34 @@
     ]
    },
    {
-    "name": "Brayden Burries",
-    "team": "MIL",
+    "name": "Moussa Diabaté",
+    "team": "CHA",
     "pos": [
-     "G"
+     "F",
+     "C"
     ],
     "tag": "",
     "wv": false,
-    "own": 37.0,
-    "gp": 13,
-    "fp": 376.6,
-    "ppg": 28.97,
-    "mpg": 25.4,
+    "own": 75.0,
+    "gp": 11,
+    "fp": 380.8,
+    "ppg": 34.62,
+    "mpg": 31.9,
     "st": {
-     "PTS": 184.0,
-     "REB": 78.0,
-     "AST": 40.0,
-     "ST": 19.0,
-     "BLK": 2.0,
-     "TO": 24.0
+     "PTS": 134.0,
+     "REB": 129.0,
+     "AST": 28.0,
+     "ST": 12.0,
+     "BLK": 11.0,
+     "TO": 19.0
     },
     "q": true,
     "why": "",
-    "pool": []
+    "pool": [
+     "F",
+     "C",
+     "ALL"
+    ]
    },
    {
     "name": "Derik Queen",
@@ -4015,150 +4322,97 @@
     ],
     "tag": "",
     "wv": false,
-    "own": 82.0,
+    "own": 83.0,
     "gp": 13,
-    "fp": 375.8,
-    "ppg": 28.91,
+    "fp": 380.7,
+    "ppg": 29.28,
     "mpg": 22.4,
     "st": {
-     "PTS": 160.0,
-     "REB": 104.0,
-     "AST": 24.0,
-     "ST": 12.0,
-     "BLK": 16.0,
+     "PTS": 164.0,
+     "REB": 106.0,
+     "AST": 23.0,
+     "ST": 11.0,
+     "BLK": 17.0,
      "TO": 29.0
     },
     "q": true,
     "why": "",
     "pool": [
+     "F",
      "C"
     ]
    },
    {
-    "name": "Miles Bridges",
-    "team": "PHX",
-    "pos": [
-     "F"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 87.0,
-    "gp": 13,
-    "fp": 375.8,
-    "ppg": 28.91,
-    "mpg": 28.4,
-    "st": {
-     "PTS": 185.0,
-     "REB": 84.0,
-     "AST": 38.0,
-     "ST": 11.0,
-     "BLK": 5.0,
-     "TO": 15.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
-    "name": "Rudy Gobert",
-    "team": "MIN",
-    "pos": [
-     "C"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 87.0,
-    "gp": 13,
-    "fp": 375.4,
-    "ppg": 28.88,
-    "mpg": 30.8,
-    "st": {
-     "PTS": 124.0,
-     "REB": 117.0,
-     "AST": 34.0,
-     "ST": 11.0,
-     "BLK": 14.0,
-     "TO": 15.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
-    "name": "Coby White",
-    "team": "CHA",
+    "name": "Derrick White",
+    "team": "BOS",
     "pos": [
      "G"
     ],
     "tag": "",
     "wv": false,
-    "own": 85.0,
-    "gp": 11,
-    "fp": 374.4,
-    "ppg": 34.04,
-    "mpg": 28.6,
+    "own": 96.0,
+    "gp": 13,
+    "fp": 379.9,
+    "ppg": 29.22,
+    "mpg": 30.7,
     "st": {
-     "PTS": 234.0,
-     "REB": 32.0,
-     "AST": 52.0,
-     "ST": 12.0,
+     "PTS": 187.0,
+     "REB": 42.0,
+     "AST": 65.0,
+     "ST": 14.0,
      "BLK": 5.0,
-     "TO": 27.0
+     "TO": 12.0
     },
     "q": true,
     "why": "",
-    "pool": [
-     "G",
-     "ALL"
-    ]
+    "pool": []
    },
    {
-    "name": "Jakob Poeltl",
-    "team": "TOR",
+    "name": "Bones Hyland",
+    "team": "MIN",
     "pos": [
-     "C"
+     "G"
     ],
     "tag": "",
     "wv": false,
-    "own": 60.0,
-    "gp": 12,
-    "fp": 371.0,
-    "ppg": 30.92,
-    "mpg": 27.8,
+    "own": 43.0,
+    "gp": 14,
+    "fp": 370.6,
+    "ppg": 26.47,
+    "mpg": 21.8,
     "st": {
-     "PTS": 139.0,
-     "REB": 105.0,
-     "AST": 28.0,
-     "ST": 15.0,
-     "BLK": 13.0,
-     "TO": 20.0
+     "PTS": 219.0,
+     "REB": 43.0,
+     "AST": 54.0,
+     "ST": 13.0,
+     "BLK": 3.0,
+     "TO": 29.0
     },
     "q": true,
     "why": "",
-    "pool": [
-     "C"
-    ]
+    "pool": []
    },
    {
-    "name": "Jonathan Kuminga",
-    "team": "MIN",
+    "name": "Brice Sensabaugh",
+    "team": "UTA",
     "pos": [
+     "G",
      "F"
     ],
     "tag": "",
     "wv": false,
-    "own": 70.0,
-    "gp": 13,
-    "fp": 366.7,
-    "ppg": 28.21,
-    "mpg": 33.5,
+    "own": 25.0,
+    "gp": 14,
+    "fp": 364.9,
+    "ppg": 26.06,
+    "mpg": 25.5,
     "st": {
-     "PTS": 209.0,
-     "REB": 71.0,
-     "AST": 33.0,
+     "PTS": 223.0,
+     "REB": 62.0,
+     "AST": 31.0,
      "ST": 10.0,
-     "BLK": 7.0,
-     "TO": 28.0
+     "BLK": 5.0,
+     "TO": 24.0
     },
     "q": true,
     "why": "",
@@ -4172,43 +4426,68 @@
     ],
     "tag": "",
     "wv": false,
-    "own": 58.0,
+    "own": 60.0,
     "gp": 13,
-    "fp": 364.5,
-    "ppg": 28.04,
+    "fp": 364.7,
+    "ppg": 28.05,
     "mpg": 34.5,
     "st": {
-     "PTS": 207.0,
-     "REB": 40.0,
-     "AST": 59.0,
-     "ST": 15.0,
+     "PTS": 218.0,
+     "REB": 41.0,
+     "AST": 57.0,
+     "ST": 13.0,
      "BLK": 1.0,
-     "TO": 27.0
+     "TO": 30.0
     },
     "q": true,
     "why": "",
     "pool": []
    },
    {
-    "name": "Mikal Bridges",
-    "team": "NYK",
+    "name": "Dillon Brooks",
+    "team": "PHX",
     "pos": [
      "F"
     ],
     "tag": "",
     "wv": false,
-    "own": 79.0,
-    "gp": 13,
-    "fp": 360.7,
-    "ppg": 27.75,
-    "mpg": 32.8,
+    "own": 53.0,
+    "gp": 14,
+    "fp": 362.2,
+    "ppg": 25.87,
+    "mpg": 29.9,
     "st": {
-     "PTS": 176.0,
-     "REB": 56.0,
-     "AST": 43.0,
-     "ST": 14.0,
-     "BLK": 10.0,
-     "TO": 19.0
+     "PTS": 270.0,
+     "REB": 46.0,
+     "AST": 36.0,
+     "ST": 4.0,
+     "BLK": 0.0,
+     "TO": 29.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
+    "name": "Jonathan Kuminga",
+    "team": "MIN",
+    "pos": [
+     "F"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 71.0,
+    "gp": 13,
+    "fp": 359.7,
+    "ppg": 27.67,
+    "mpg": 33.1,
+    "st": {
+     "PTS": 205.0,
+     "REB": 71.0,
+     "AST": 31.0,
+     "ST": 10.0,
+     "BLK": 8.0,
+     "TO": 31.0
     },
     "q": true,
     "why": "",
@@ -4223,7 +4502,7 @@
     ],
     "tag": "",
     "wv": false,
-    "own": 85.0,
+    "own": 84.0,
     "gp": 12,
     "fp": 357.6,
     "ppg": 29.8,
@@ -4239,33 +4518,9 @@
     "q": true,
     "why": "",
     "pool": [
+     "G",
      "F"
     ]
-   },
-   {
-    "name": "Ace Bailey",
-    "team": "UTA",
-    "pos": [
-     "F"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 72.0,
-    "gp": 13,
-    "fp": 357.4,
-    "ppg": 27.49,
-    "mpg": 29.7,
-    "st": {
-     "PTS": 182.0,
-     "REB": 67.0,
-     "AST": 26.0,
-     "ST": 19.0,
-     "BLK": 8.0,
-     "TO": 25.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
    },
    {
     "name": "Tre Jones",
@@ -4277,198 +4532,143 @@
     "wv": false,
     "own": 35.0,
     "gp": 13,
-    "fp": 355.4,
-    "ppg": 27.34,
-    "mpg": 22.4,
+    "fp": 355.0,
+    "ppg": 27.31,
+    "mpg": 21.9,
     "st": {
-     "PTS": 175.0,
-     "REB": 32.0,
+     "PTS": 172.0,
+     "REB": 35.0,
      "AST": 72.0,
      "ST": 15.0,
-     "BLK": 3.0,
-     "TO": 20.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
-    "name": "Brice Sensabaugh",
-    "team": "UTA",
-    "pos": [
-     "G",
-     "F"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 22.0,
-    "gp": 13,
-    "fp": 350.7,
-    "ppg": 26.98,
-    "mpg": 25.8,
-    "st": {
-     "PTS": 217.0,
-     "REB": 56.0,
-     "AST": 31.0,
-     "ST": 9.0,
-     "BLK": 5.0,
-     "TO": 22.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
-    "name": "Christian Braun",
-    "team": "DEN",
-    "pos": [
-     "G",
-     "F"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 68.0,
-    "gp": 12,
-    "fp": 346.2,
-    "ppg": 28.85,
-    "mpg": 32.0,
-    "st": {
-     "PTS": 171.0,
-     "REB": 56.0,
-     "AST": 34.0,
-     "ST": 17.0,
-     "BLK": 6.0,
-     "TO": 12.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
-    "name": "Bones Hyland",
-    "team": "MIN",
-    "pos": [
-     "G"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 40.0,
-    "gp": 14,
-    "fp": 343.7,
-    "ppg": 24.55,
-    "mpg": 21.5,
-    "st": {
-     "PTS": 211.0,
-     "REB": 36.0,
-     "AST": 51.0,
-     "ST": 11.0,
-     "BLK": 3.0,
-     "TO": 29.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
-    "name": "Moussa Diabaté",
-    "team": "CHA",
-    "pos": [
-     "F",
-     "C"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 74.0,
-    "gp": 10,
-    "fp": 343.6,
-    "ppg": 34.36,
-    "mpg": 32.5,
-    "st": {
-     "PTS": 124.0,
-     "REB": 113.0,
-     "AST": 26.0,
-     "ST": 12.0,
-     "BLK": 9.0,
+     "BLK": 2.0,
      "TO": 18.0
     },
     "q": true,
     "why": "",
-    "pool": [
-     "F",
-     "C",
-     "ALL"
-    ]
+    "pool": []
    },
    {
-    "name": "Saddiq Bey",
-    "team": "NOP",
+    "name": "Isaiah Joe",
+    "team": "DET",
     "pos": [
+     "G",
      "F"
     ],
     "tag": "",
     "wv": false,
-    "own": 60.0,
-    "gp": 13,
-    "fp": 340.0,
-    "ppg": 26.15,
-    "mpg": 32.0,
+    "own": 50.0,
+    "gp": 12,
+    "fp": 350.6,
+    "ppg": 29.22,
+    "mpg": 28.9,
     "st": {
-     "PTS": 164.0,
-     "REB": 65.0,
-     "AST": 40.0,
-     "ST": 12.0,
-     "BLK": 4.0,
-     "TO": 10.0
+     "PTS": 191.0,
+     "REB": 33.0,
+     "AST": 42.0,
+     "ST": 21.0,
+     "BLK": 3.0,
+     "TO": 15.0
     },
     "q": true,
     "why": "",
     "pool": []
    },
    {
-    "name": "Dillon Brooks",
-    "team": "PHX",
-    "pos": [
-     "F"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 51.0,
-    "gp": 13,
-    "fp": 338.8,
-    "ppg": 26.06,
-    "mpg": 29.8,
-    "st": {
-     "PTS": 254.0,
-     "REB": 44.0,
-     "AST": 32.0,
-     "ST": 4.0,
-     "BLK": 0.0,
-     "TO": 28.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
-    "name": "Derrick White",
-    "team": "BOS",
+    "name": "Brandin Podziemski",
+    "team": "GSW",
     "pos": [
      "G"
     ],
     "tag": "",
     "wv": false,
-    "own": 96.0,
+    "own": 82.0,
     "gp": 12,
-    "fp": 337.6,
-    "ppg": 28.13,
-    "mpg": 30.7,
+    "fp": 344.1,
+    "ppg": 28.68,
+    "mpg": 33.6,
     "st": {
-     "PTS": 164.0,
-     "REB": 38.0,
-     "AST": 56.0,
+     "PTS": 195.0,
+     "REB": 58.0,
+     "AST": 47.0,
+     "ST": 9.0,
+     "BLK": 3.0,
+     "TO": 27.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
+    "name": "Collin Gillespie",
+    "team": "PHX",
+    "pos": [
+     "G"
+    ],
+    "tag": "Q",
+    "wv": false,
+    "own": 39.0,
+    "gp": 14,
+    "fp": 342.1,
+    "ppg": 24.44,
+    "mpg": 26.6,
+    "st": {
+     "PTS": 176.0,
+     "REB": 58.0,
+     "AST": 53.0,
      "ST": 13.0,
-     "BLK": 5.0,
-     "TO": 10.0
+     "BLK": 1.0,
+     "TO": 25.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
+    "name": "Jalen Suggs",
+    "team": "ORL",
+    "pos": [
+     "G"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 71.0,
+    "gp": 12,
+    "fp": 338.9,
+    "ppg": 28.24,
+    "mpg": 27.6,
+    "st": {
+     "PTS": 141.0,
+     "REB": 72.0,
+     "AST": 53.0,
+     "ST": 17.0,
+     "BLK": 6.0,
+     "TO": 37.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
+    "name": "Jalen Green",
+    "team": "NOP",
+    "pos": [
+     "G",
+     "F"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 63.0,
+    "gp": 13,
+    "fp": 337.5,
+    "ppg": 25.96,
+    "mpg": 27.9,
+    "st": {
+     "PTS": 187.0,
+     "REB": 50.0,
+     "AST": 37.0,
+     "ST": 15.0,
+     "BLK": 4.0,
+     "TO": 22.0
     },
     "q": true,
     "why": "",
@@ -4480,7 +4680,7 @@
     "pos": [
      "F"
     ],
-    "tag": "",
+    "tag": "Q",
     "wv": false,
     "own": 67.0,
     "gp": 13,
@@ -4500,31 +4700,6 @@
     "pool": []
    },
    {
-    "name": "Brandin Podziemski",
-    "team": "GSW",
-    "pos": [
-     "G"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 82.0,
-    "gp": 11,
-    "fp": 330.4,
-    "ppg": 30.04,
-    "mpg": 33.9,
-    "st": {
-     "PTS": 191.0,
-     "REB": 52.0,
-     "AST": 42.0,
-     "ST": 9.0,
-     "BLK": 3.0,
-     "TO": 22.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
     "name": "Kelly Oubre Jr.",
     "team": "IND",
     "pos": [
@@ -4532,7 +4707,7 @@
     ],
     "tag": "",
     "wv": false,
-    "own": 39.0,
+    "own": 38.0,
     "gp": 12,
     "fp": 330.1,
     "ppg": 27.51,
@@ -4557,7 +4732,7 @@
     ],
     "tag": "",
     "wv": false,
-    "own": 63.0,
+    "own": 62.0,
     "gp": 12,
     "fp": 328.8,
     "ppg": 27.4,
@@ -4575,6 +4750,108 @@
     "pool": []
    },
    {
+    "name": "Quentin Grimes",
+    "team": "LAL",
+    "pos": [
+     "G",
+     "F"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 31.0,
+    "gp": 12,
+    "fp": 324.4,
+    "ppg": 27.03,
+    "mpg": 31.9,
+    "st": {
+     "PTS": 204.0,
+     "REB": 42.0,
+     "AST": 42.0,
+     "ST": 7.0,
+     "BLK": 4.0,
+     "TO": 26.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
+    "name": "Wendell Carter Jr.",
+    "team": "ORL",
+    "pos": [
+     "C"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 76.0,
+    "gp": 12,
+    "fp": 323.8,
+    "ppg": 26.98,
+    "mpg": 31.1,
+    "st": {
+     "PTS": 130.0,
+     "REB": 99.0,
+     "AST": 22.0,
+     "ST": 10.0,
+     "BLK": 9.0,
+     "TO": 15.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
+    "name": "Anthony Black",
+    "team": "ORL",
+    "pos": [
+     "G",
+     "F"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 72.0,
+    "gp": 11,
+    "fp": 321.1,
+    "ppg": 29.19,
+    "mpg": 30.6,
+    "st": {
+     "PTS": 134.0,
+     "REB": 53.0,
+     "AST": 59.0,
+     "ST": 15.0,
+     "BLK": 6.0,
+     "TO": 28.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
+    "name": "Saddiq Bey",
+    "team": "NOP",
+    "pos": [
+     "F"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 58.0,
+    "gp": 13,
+    "fp": 319.9,
+    "ppg": 24.61,
+    "mpg": 30.6,
+    "st": {
+     "PTS": 153.0,
+     "REB": 62.0,
+     "AST": 37.0,
+     "ST": 12.0,
+     "BLK": 4.0,
+     "TO": 11.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
     "name": "Scoot Henderson",
     "team": "POR",
     "pos": [
@@ -4582,7 +4859,7 @@
     ],
     "tag": "",
     "wv": false,
-    "own": 26.0,
+    "own": 28.0,
     "gp": 13,
     "fp": 319.8,
     "ppg": 24.6,
@@ -4600,77 +4877,76 @@
     "pool": []
    },
    {
-    "name": "Daniel Gafford",
-    "team": "DAL",
+    "name": "Ryan Rollins",
+    "team": "MIL",
     "pos": [
-     "C"
+     "G"
     ],
     "tag": "",
     "wv": false,
-    "own": 54.0,
-    "gp": 11,
-    "fp": 317.5,
-    "ppg": 28.86,
-    "mpg": 25.6,
+    "own": 77.0,
+    "gp": 12,
+    "fp": 318.8,
+    "ppg": 26.57,
+    "mpg": 26.8,
     "st": {
-     "PTS": 121.0,
-     "REB": 70.0,
-     "AST": 25.0,
-     "ST": 15.0,
-     "BLK": 15.0,
-     "TO": 15.0
+     "PTS": 150.0,
+     "REB": 39.0,
+     "AST": 52.0,
+     "ST": 19.0,
+     "BLK": 4.0,
+     "TO": 25.0
     },
     "q": true,
     "why": "",
     "pool": []
    },
    {
-    "name": "John Collins",
-    "team": "DET",
+    "name": "Mikel Brown Jr.",
+    "team": "BKN",
     "pos": [
-     "F",
-     "C"
+     "G"
     ],
     "tag": "",
     "wv": false,
-    "own": 69.0,
+    "own": 40.0,
     "gp": 13,
-    "fp": 317.0,
-    "ppg": 24.38,
-    "mpg": 25.7,
+    "fp": 318.8,
+    "ppg": 24.52,
+    "mpg": 27.4,
     "st": {
-     "PTS": 181.0,
-     "REB": 65.0,
-     "AST": 10.0,
-     "ST": 12.0,
-     "BLK": 9.0,
-     "TO": 20.0
+     "PTS": 203.0,
+     "REB": 29.0,
+     "AST": 54.0,
+     "ST": 8.0,
+     "BLK": 1.0,
+     "TO": 27.0
     },
     "q": true,
     "why": "",
     "pool": []
    },
    {
-    "name": "Isaiah Joe",
-    "team": "DET",
+    "name": "Josh Hart",
+    "team": "NYK",
     "pos": [
      "G",
      "F"
     ],
     "tag": "",
     "wv": false,
-    "own": 50.0,
-    "gp": 11,
-    "fp": 316.3,
-    "ppg": 28.75,
-    "mpg": 28.4,
+    "own": 78.0,
+    "gp": 12,
+    "fp": 315.9,
+    "ppg": 26.32,
+    "mpg": 31.8,
     "st": {
-     "PTS": 176.0,
-     "REB": 29.0,
-     "AST": 35.0,
-     "ST": 19.0,
+     "PTS": 96.0,
+     "REB": 77.0,
+     "AST": 63.0,
+     "ST": 13.0,
      "BLK": 3.0,
-     "TO": 13.0
+     "TO": 15.0
     },
     "q": true,
     "why": "",
@@ -4684,7 +4960,7 @@
     ],
     "tag": "",
     "wv": false,
-    "own": 48.0,
+    "own": 44.0,
     "gp": 13,
     "fp": 314.0,
     "ppg": 24.15,
@@ -4702,51 +4978,103 @@
     "pool": []
    },
    {
-    "name": "Cameron Johnson",
-    "team": "DEN",
+    "name": "John Collins",
+    "team": "DET",
     "pos": [
-     "F"
+     "F",
+     "C"
     ],
     "tag": "",
     "wv": false,
-    "own": 33.0,
+    "own": 70.0,
     "gp": 13,
-    "fp": 312.0,
-    "ppg": 24.0,
-    "mpg": 28.1,
+    "fp": 313.8,
+    "ppg": 24.14,
+    "mpg": 25.1,
     "st": {
-     "PTS": 163.0,
-     "REB": 40.0,
-     "AST": 38.0,
-     "ST": 17.0,
-     "BLK": 4.0,
-     "TO": 19.0
+     "PTS": 181.0,
+     "REB": 59.0,
+     "AST": 12.0,
+     "ST": 12.0,
+     "BLK": 10.0,
+     "TO": 22.0
     },
     "q": true,
     "why": "",
     "pool": []
    },
    {
-    "name": "Buddy Hield",
+    "name": "Jalen Smith",
     "team": "CHI",
+    "pos": [
+     "F",
+     "C"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 74.0,
+    "gp": 11,
+    "fp": 313.7,
+    "ppg": 28.52,
+    "mpg": 26.4,
+    "st": {
+     "PTS": 140.0,
+     "REB": 81.0,
+     "AST": 31.0,
+     "ST": 9.0,
+     "BLK": 8.0,
+     "TO": 21.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
+    "name": "Tari Eason",
+    "team": "HOU",
     "pos": [
      "G",
      "F"
     ],
     "tag": "",
     "wv": false,
-    "own": 21.0,
+    "own": 34.0,
     "gp": 13,
-    "fp": 310.1,
-    "ppg": 23.85,
-    "mpg": 23.9,
+    "fp": 309.9,
+    "ppg": 23.84,
+    "mpg": 23.5,
     "st": {
-     "PTS": 184.0,
-     "REB": 53.0,
-     "AST": 27.0,
+     "PTS": 142.0,
+     "REB": 72.0,
+     "AST": 25.0,
      "ST": 11.0,
-     "BLK": 1.0,
-     "TO": 14.0
+     "BLK": 11.0,
+     "TO": 22.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
+    "name": "Neemias Queta",
+    "team": "BOS",
+    "pos": [
+     "C"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 63.0,
+    "gp": 12,
+    "fp": 309.8,
+    "ppg": 25.82,
+    "mpg": 24.9,
+    "st": {
+     "PTS": 149.0,
+     "REB": 94.0,
+     "AST": 26.0,
+     "ST": 5.0,
+     "BLK": 8.0,
+     "TO": 30.0
     },
     "q": true,
     "why": "",
@@ -4760,7 +5088,7 @@
     ],
     "tag": "O",
     "wv": false,
-    "own": 66.0,
+    "own": 64.0,
     "gp": 10,
     "fp": 309.6,
     "ppg": 30.96,
@@ -4776,59 +5104,9 @@
     "q": true,
     "why": "",
     "pool": [
-     "G"
-    ]
-   },
-   {
-    "name": "Terrence Shannon Jr.",
-    "team": "MIN",
-    "pos": [
      "G",
-     "F"
-    ],
-    "tag": "Q",
-    "wv": false,
-    "own": 19.0,
-    "gp": 13,
-    "fp": 307.9,
-    "ppg": 23.68,
-    "mpg": 27.0,
-    "st": {
-     "PTS": 205.0,
-     "REB": 37.0,
-     "AST": 41.0,
-     "ST": 8.0,
-     "BLK": 0.0,
-     "TO": 27.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
-    "name": "Wendell Carter Jr.",
-    "team": "ORL",
-    "pos": [
-     "C"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 76.0,
-    "gp": 11,
-    "fp": 307.4,
-    "ppg": 27.95,
-    "mpg": 31.6,
-    "st": {
-     "PTS": 123.0,
-     "REB": 92.0,
-     "AST": 22.0,
-     "ST": 9.0,
-     "BLK": 9.0,
-     "TO": 13.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
+     "ALL"
+    ]
    },
    {
     "name": "Isaiah Hartenstein",
@@ -4836,9 +5114,9 @@
     "pos": [
      "C"
     ],
-    "tag": "O",
+    "tag": "Q",
     "wv": false,
-    "own": 84.0,
+    "own": 83.0,
     "gp": 11,
     "fp": 305.5,
     "ppg": 27.77,
@@ -4856,51 +5134,26 @@
     "pool": []
    },
    {
-    "name": "Jalen Green",
-    "team": "NOP",
+    "name": "Christian Braun",
+    "team": "DEN",
     "pos": [
      "G",
      "F"
     ],
     "tag": "",
     "wv": false,
-    "own": 64.0,
-    "gp": 12,
-    "fp": 301.3,
-    "ppg": 25.11,
-    "mpg": 27.8,
+    "own": 68.0,
+    "gp": 11,
+    "fp": 304.3,
+    "ppg": 27.66,
+    "mpg": 32.4,
     "st": {
-     "PTS": 166.0,
-     "REB": 44.0,
+     "PTS": 154.0,
+     "REB": 49.0,
      "AST": 33.0,
-     "ST": 15.0,
-     "BLK": 3.0,
-     "TO": 21.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
-    "name": "Collin Gillespie",
-    "team": "PHX",
-    "pos": [
-     "G"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 39.0,
-    "gp": 13,
-    "fp": 301.3,
-    "ppg": 23.18,
-    "mpg": 26.2,
-    "st": {
-     "PTS": 151.0,
-     "REB": 54.0,
-     "AST": 49.0,
-     "ST": 11.0,
-     "BLK": 1.0,
-     "TO": 24.0
+     "ST": 13.0,
+     "BLK": 5.0,
+     "TO": 12.0
     },
     "q": true,
     "why": "",
@@ -4914,7 +5167,7 @@
     ],
     "tag": "",
     "wv": false,
-    "own": 44.0,
+    "own": 42.0,
     "gp": 11,
     "fp": 299.3,
     "ppg": 27.21,
@@ -4932,14 +5185,66 @@
     "pool": []
    },
    {
+    "name": "Landry Shamet",
+    "team": "NYK",
+    "pos": [
+     "G",
+     "F"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 12.0,
+    "gp": 14,
+    "fp": 298.0,
+    "ppg": 21.29,
+    "mpg": 30.9,
+    "st": {
+     "PTS": 185.0,
+     "REB": 40.0,
+     "AST": 26.0,
+     "ST": 12.0,
+     "BLK": 1.0,
+     "TO": 13.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
+    "name": "Buddy Hield",
+    "team": "CHI",
+    "pos": [
+     "G",
+     "F"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 20.0,
+    "gp": 13,
+    "fp": 297.2,
+    "ppg": 22.86,
+    "mpg": 23.3,
+    "st": {
+     "PTS": 174.0,
+     "REB": 51.0,
+     "AST": 26.0,
+     "ST": 10.0,
+     "BLK": 2.0,
+     "TO": 13.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
     "name": "Payton Pritchard",
     "team": "BOS",
     "pos": [
      "G"
     ],
-    "tag": "O",
+    "tag": "Q",
     "wv": false,
-    "own": 83.0,
+    "own": 82.0,
     "gp": 12,
     "fp": 296.3,
     "ppg": 24.69,
@@ -4955,28 +5260,427 @@
     "q": true,
     "why": "",
     "pool": []
+   }
+  ],
+  "l14": [
+   {
+    "name": "Bones Hyland",
+    "team": "MIN",
+    "pos": [
+     "G"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 43.0,
+    "gp": 6,
+    "fp": 219.1,
+    "ppg": 36.52,
+    "mpg": 26.5,
+    "st": {
+     "PTS": 134.0,
+     "REB": 28.0,
+     "AST": 27.0,
+     "ST": 8.0,
+     "BLK": 1.0,
+     "TO": 16.0
+    },
+    "q": true,
+    "why": "",
+    "pool": [
+     "G",
+     "ALL"
+    ]
    },
    {
-    "name": "Jalen Smith",
-    "team": "CHI",
+    "name": "Mikal Bridges",
+    "team": "NYK",
+    "pos": [
+     "F"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 80.0,
+    "gp": 6,
+    "fp": 207.6,
+    "ppg": 34.6,
+    "mpg": 35.8,
+    "st": {
+     "PTS": 115.0,
+     "REB": 23.0,
+     "AST": 26.0,
+     "ST": 6.0,
+     "BLK": 5.0,
+     "TO": 7.0
+    },
+    "q": true,
+    "why": "",
+    "pool": [
+     "F",
+     "ALL"
+    ]
+   },
+   {
+    "name": "Cam Spencer",
+    "team": "MEM",
+    "pos": [
+     "G"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 64.0,
+    "gp": 6,
+    "fp": 201.9,
+    "ppg": 33.65,
+    "mpg": 31.2,
+    "st": {
+     "PTS": 107.0,
+     "REB": 22.0,
+     "AST": 39.0,
+     "ST": 8.0,
+     "BLK": 0.0,
+     "TO": 14.0
+    },
+    "q": true,
+    "why": "",
+    "pool": [
+     "G"
+    ]
+   },
+   {
+    "name": "Jaxson Hayes",
+    "team": "UTA",
+    "pos": [
+     "C"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 22.0,
+    "gp": 6,
+    "fp": 186.1,
+    "ppg": 31.02,
+    "mpg": 24.2,
+    "st": {
+     "PTS": 80.0,
+     "REB": 43.0,
+     "AST": 15.0,
+     "ST": 5.0,
+     "BLK": 8.0,
+     "TO": 7.0
+    },
+    "q": true,
+    "why": "",
+    "pool": [
+     "C"
+    ]
+   },
+   {
+    "name": "Ace Bailey",
+    "team": "UTA",
+    "pos": [
+     "F"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 72.0,
+    "gp": 6,
+    "fp": 182.9,
+    "ppg": 30.48,
+    "mpg": 31.8,
+    "st": {
+     "PTS": 101.0,
+     "REB": 27.0,
+     "AST": 9.0,
+     "ST": 10.0,
+     "BLK": 5.0,
+     "TO": 9.0
+    },
+    "q": true,
+    "why": "",
+    "pool": [
+     "F"
+    ]
+   },
+   {
+    "name": "Jakob Poeltl",
+    "team": "TOR",
+    "pos": [
+     "C"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 61.0,
+    "gp": 6,
+    "fp": 177.2,
+    "ppg": 29.53,
+    "mpg": 29.5,
+    "st": {
+     "PTS": 79.0,
+     "REB": 51.0,
+     "AST": 10.0,
+     "ST": 5.0,
+     "BLK": 7.0,
+     "TO": 14.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
+    "name": "Dillon Brooks",
+    "team": "PHX",
+    "pos": [
+     "F"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 53.0,
+    "gp": 6,
+    "fp": 177.1,
+    "ppg": 29.52,
+    "mpg": 32.0,
+    "st": {
+     "PTS": 154.0,
+     "REB": 18.0,
+     "AST": 9.0,
+     "ST": 1.0,
+     "BLK": 0.0,
+     "TO": 15.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
+    "name": "Miles Bridges",
+    "team": "PHX",
+    "pos": [
+     "F"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 88.0,
+    "gp": 6,
+    "fp": 177.0,
+    "ppg": 29.5,
+    "mpg": 29.0,
+    "st": {
+     "PTS": 100.0,
+     "REB": 35.0,
+     "AST": 16.0,
+     "ST": 6.0,
+     "BLK": 1.0,
+     "TO": 10.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
+    "name": "Jonathan Kuminga",
+    "team": "MIN",
+    "pos": [
+     "F"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 71.0,
+    "gp": 6,
+    "fp": 174.8,
+    "ppg": 29.13,
+    "mpg": 33.2,
+    "st": {
+     "PTS": 98.0,
+     "REB": 34.0,
+     "AST": 16.0,
+     "ST": 6.0,
+     "BLK": 2.0,
+     "TO": 12.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
+    "name": "Moussa Diabaté",
+    "team": "CHA",
     "pos": [
      "F",
      "C"
     ],
     "tag": "",
     "wv": false,
-    "own": 74.0,
-    "gp": 10,
-    "fp": 291.8,
-    "ppg": 29.18,
-    "mpg": 26.1,
+    "own": 75.0,
+    "gp": 5,
+    "fp": 173.5,
+    "ppg": 34.7,
+    "mpg": 30.8,
     "st": {
-     "PTS": 136.0,
-     "REB": 74.0,
-     "AST": 28.0,
-     "ST": 7.0,
+     "PTS": 65.0,
+     "REB": 55.0,
+     "AST": 11.0,
+     "ST": 6.0,
+     "BLK": 5.0,
+     "TO": 7.0
+    },
+    "q": true,
+    "why": "",
+    "pool": [
+     "F",
+     "C",
+     "ALL"
+    ]
+   },
+   {
+    "name": "Matas Buzelis",
+    "team": "CHI",
+    "pos": [
+     "F"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 90.0,
+    "gp": 6,
+    "fp": 172.6,
+    "ppg": 28.77,
+    "mpg": 28.0,
+    "st": {
+     "PTS": 90.0,
+     "REB": 28.0,
+     "AST": 16.0,
+     "ST": 0.0,
+     "BLK": 12.0,
+     "TO": 11.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
+    "name": "Derrick White",
+    "team": "BOS",
+    "pos": [
+     "G"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 96.0,
+    "gp": 5,
+    "fp": 172.6,
+    "ppg": 34.52,
+    "mpg": 32.2,
+    "st": {
+     "PTS": 91.0,
+     "REB": 13.0,
+     "AST": 30.0,
+     "ST": 6.0,
+     "BLK": 3.0,
+     "TO": 6.0
+    },
+    "q": true,
+    "why": "",
+    "pool": [
+     "G",
+     "ALL"
+    ]
+   },
+   {
+    "name": "Jusuf Nurkić",
+    "team": "UTA",
+    "pos": [
+     "C"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 74.0,
+    "gp": 6,
+    "fp": 170.0,
+    "ppg": 28.33,
+    "mpg": 21.5,
+    "st": {
+     "PTS": 45.0,
+     "REB": 50.0,
+     "AST": 36.0,
+     "ST": 8.0,
+     "BLK": 3.0,
+     "TO": 22.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
+    "name": "Coby White",
+    "team": "CHA",
+    "pos": [
+     "G"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 86.0,
+    "gp": 5,
+    "fp": 166.8,
+    "ppg": 33.36,
+    "mpg": 31.4,
+    "st": {
+     "PTS": 103.0,
+     "REB": 14.0,
+     "AST": 30.0,
+     "ST": 6.0,
+     "BLK": 1.0,
+     "TO": 19.0
+    },
+    "q": true,
+    "why": "",
+    "pool": [
+     "G"
+    ]
+   },
+   {
+    "name": "Brice Sensabaugh",
+    "team": "UTA",
+    "pos": [
+     "G",
+     "F"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 25.0,
+    "gp": 6,
+    "fp": 166.2,
+    "ppg": 27.7,
+    "mpg": 28.7,
+    "st": {
+     "PTS": 103.0,
+     "REB": 26.0,
+     "AST": 12.0,
+     "ST": 6.0,
+     "BLK": 2.0,
+     "TO": 10.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
+    "name": "Rudy Gobert",
+    "team": "MIN",
+    "pos": [
+     "C"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 87.0,
+    "gp": 5,
+    "fp": 164.6,
+    "ppg": 32.92,
+    "mpg": 33.6,
+    "st": {
+     "PTS": 54.0,
+     "REB": 53.0,
+     "AST": 14.0,
+     "ST": 2.0,
      "BLK": 8.0,
-     "TO": 20.0
+     "TO": 4.0
     },
     "q": true,
     "why": "",
@@ -4992,396 +5696,45 @@
     ],
     "tag": "",
     "wv": false,
-    "own": 36.0,
-    "gp": 13,
-    "fp": 291.6,
-    "ppg": 22.43,
-    "mpg": 26.5,
-    "st": {
-     "PTS": 187.0,
-     "REB": 28.0,
-     "AST": 48.0,
-     "ST": 8.0,
-     "BLK": 1.0,
-     "TO": 28.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
-    "name": "Klay Thompson",
-    "team": "MIA",
-    "pos": [
-     "G",
-     "F"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 46.0,
-    "gp": 12,
-    "fp": 289.7,
-    "ppg": 24.14,
-    "mpg": 24.1,
-    "st": {
-     "PTS": 173.0,
-     "REB": 26.0,
-     "AST": 31.0,
-     "ST": 7.0,
-     "BLK": 9.0,
-     "TO": 9.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
-    "name": "Julian Champagnie",
-    "team": "SAS",
-    "pos": [
-     "F"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 32.0,
-    "gp": 13,
-    "fp": 288.2,
-    "ppg": 22.17,
-    "mpg": 29.4,
-    "st": {
-     "PTS": 142.0,
-     "REB": 66.0,
-     "AST": 22.0,
-     "ST": 8.0,
-     "BLK": 8.0,
-     "TO": 14.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
-    "name": "Josh Hart",
-    "team": "NYK",
-    "pos": [
-     "G",
-     "F"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 79.0,
-    "gp": 11,
-    "fp": 288.0,
-    "ppg": 26.18,
-    "mpg": 32.3,
-    "st": {
-     "PTS": 92.0,
-     "REB": 70.0,
-     "AST": 54.0,
-     "ST": 12.0,
-     "BLK": 3.0,
-     "TO": 14.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
-    "name": "Charles Bassey",
-    "team": "GSW",
-    "pos": [
-     "C"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 26.0,
-    "gp": 11,
-    "fp": 287.6,
-    "ppg": 26.15,
-    "mpg": 22.0,
-    "st": {
-     "PTS": 129.0,
-     "REB": 88.0,
-     "AST": 14.0,
-     "ST": 9.0,
-     "BLK": 9.0,
-     "TO": 22.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   }
-  ],
-  "l14": [
-   {
-    "name": "Kyshawn George",
-    "team": "WAS",
-    "pos": [
-     "G",
-     "F"
-    ],
-    "tag": "Q",
-    "wv": false,
-    "own": 88.0,
-    "gp": 5,
-    "fp": 197.1,
-    "ppg": 39.42,
-    "mpg": 34.0,
-    "st": {
-     "PTS": 89.0,
-     "REB": 28.0,
-     "AST": 25.0,
-     "ST": 9.0,
-     "BLK": 9.0,
-     "TO": 17.0
-    },
-    "q": true,
-    "why": "",
-    "pool": [
-     "G",
-     "F",
-     "ALL"
-    ]
-   },
-   {
-    "name": "Bones Hyland",
-    "team": "MIN",
-    "pos": [
-     "G"
-    ],
-    "tag": "",
-    "wv": false,
     "own": 40.0,
     "gp": 5,
-    "fp": 178.0,
-    "ppg": 35.6,
-    "mpg": 26.8,
+    "fp": 164.5,
+    "ppg": 32.9,
+    "mpg": 30.6,
     "st": {
-     "PTS": 114.0,
-     "REB": 20.0,
-     "AST": 22.0,
-     "ST": 6.0,
+     "PTS": 105.0,
+     "REB": 15.0,
+     "AST": 23.0,
+     "ST": 5.0,
      "BLK": 1.0,
-     "TO": 14.0
+     "TO": 11.0
     },
     "q": true,
     "why": "",
     "pool": [
-     "G",
-     "ALL"
+     "G"
     ]
    },
    {
-    "name": "Cam Spencer",
-    "team": "MEM",
+    "name": "Brandin Podziemski",
+    "team": "GSW",
     "pos": [
      "G"
     ],
     "tag": "",
     "wv": false,
-    "own": 61.0,
+    "own": 82.0,
     "gp": 5,
-    "fp": 174.7,
-    "ppg": 34.94,
-    "mpg": 30.6,
+    "fp": 162.2,
+    "ppg": 32.44,
+    "mpg": 34.6,
     "st": {
-     "PTS": 95.0,
-     "REB": 21.0,
-     "AST": 33.0,
+     "PTS": 84.0,
+     "REB": 31.0,
+     "AST": 24.0,
      "ST": 5.0,
      "BLK": 0.0,
      "TO": 10.0
-    },
-    "q": true,
-    "why": "",
-    "pool": [
-     "G"
-    ]
-   },
-   {
-    "name": "Devin Vassell",
-    "team": "SAS",
-    "pos": [
-     "G",
-     "F"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 63.0,
-    "gp": 5,
-    "fp": 173.4,
-    "ppg": 34.68,
-    "mpg": 34.6,
-    "st": {
-     "PTS": 69.0,
-     "REB": 17.0,
-     "AST": 20.0,
-     "ST": 14.0,
-     "BLK": 6.0,
-     "TO": 6.0
-    },
-    "q": true,
-    "why": "",
-    "pool": [
-     "F"
-    ]
-   },
-   {
-    "name": "Mikal Bridges",
-    "team": "NYK",
-    "pos": [
-     "F"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 79.0,
-    "gp": 5,
-    "fp": 171.5,
-    "ppg": 34.3,
-    "mpg": 34.8,
-    "st": {
-     "PTS": 85.0,
-     "REB": 20.0,
-     "AST": 23.0,
-     "ST": 6.0,
-     "BLK": 5.0,
-     "TO": 5.0
-    },
-    "q": true,
-    "why": "",
-    "pool": [
-     "F"
-    ]
-   },
-   {
-    "name": "Coby White",
-    "team": "CHA",
-    "pos": [
-     "G"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 85.0,
-    "gp": 5,
-    "fp": 169.8,
-    "ppg": 33.96,
-    "mpg": 31.6,
-    "st": {
-     "PTS": 114.0,
-     "REB": 14.0,
-     "AST": 26.0,
-     "ST": 4.0,
-     "BLK": 1.0,
-     "TO": 15.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
-    "name": "Moussa Diabaté",
-    "team": "CHA",
-    "pos": [
-     "F",
-     "C"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 74.0,
-    "gp": 5,
-    "fp": 165.7,
-    "ppg": 33.14,
-    "mpg": 31.6,
-    "st": {
-     "PTS": 62.0,
-     "REB": 46.0,
-     "AST": 15.0,
-     "ST": 8.0,
-     "BLK": 3.0,
-     "TO": 7.0
-    },
-    "q": true,
-    "why": "",
-    "pool": [
-     "F",
-     "C"
-    ]
-   },
-   {
-    "name": "Jakob Poeltl",
-    "team": "TOR",
-    "pos": [
-     "C"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 60.0,
-    "gp": 5,
-    "fp": 165.0,
-    "ppg": 33.0,
-    "mpg": 29.6,
-    "st": {
-     "PTS": 69.0,
-     "REB": 50.0,
-     "AST": 10.0,
-     "ST": 4.0,
-     "BLK": 7.0,
-     "TO": 12.0
-    },
-    "q": true,
-    "why": "",
-    "pool": [
-     "C"
-    ]
-   },
-   {
-    "name": "Isaiah Joe",
-    "team": "DET",
-    "pos": [
-     "G",
-     "F"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 50.0,
-    "gp": 5,
-    "fp": 161.9,
-    "ppg": 32.38,
-    "mpg": 32.4,
-    "st": {
-     "PTS": 71.0,
-     "REB": 17.0,
-     "AST": 23.0,
-     "ST": 12.0,
-     "BLK": 3.0,
-     "TO": 9.0
-    },
-    "q": true,
-    "why": "",
-    "pool": [
-     "F"
-    ]
-   },
-   {
-    "name": "Jonathan Kuminga",
-    "team": "MIN",
-    "pos": [
-     "F"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 70.0,
-    "gp": 5,
-    "fp": 160.7,
-    "ppg": 32.14,
-    "mpg": 34.0,
-    "st": {
-     "PTS": 91.0,
-     "REB": 31.0,
-     "AST": 15.0,
-     "ST": 5.0,
-     "BLK": 1.0,
-     "TO": 8.0
     },
     "q": true,
     "why": "",
@@ -5393,7 +5746,7 @@
     "pos": [
      "F"
     ],
-    "tag": "",
+    "tag": "Q",
     "wv": false,
     "own": 67.0,
     "gp": 5,
@@ -5410,28 +5763,29 @@
     },
     "q": true,
     "why": "",
-    "pool": []
+    "pool": [
+     "F"
+    ]
    },
    {
-    "name": "Ajay Mitchell",
-    "team": "OKC",
+    "name": "Daniss Jenkins",
+    "team": "DET",
     "pos": [
-     "G",
-     "F"
+     "G"
     ],
     "tag": "",
     "wv": false,
-    "own": 85.0,
+    "own": 60.0,
     "gp": 5,
-    "fp": 156.6,
-    "ppg": 31.32,
-    "mpg": 33.8,
+    "fp": 157.0,
+    "ppg": 31.4,
+    "mpg": 33.6,
     "st": {
-     "PTS": 85.0,
-     "REB": 18.0,
-     "AST": 24.0,
-     "ST": 6.0,
-     "BLK": 2.0,
+     "PTS": 110.0,
+     "REB": 10.0,
+     "AST": 20.0,
+     "ST": 4.0,
+     "BLK": 1.0,
      "TO": 10.0
     },
     "q": true,
@@ -5439,79 +5793,32 @@
     "pool": []
    },
    {
-    "name": "Derrick White",
-    "team": "BOS",
+    "name": "Anthony Black",
+    "team": "ORL",
     "pos": [
-     "G"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 96.0,
-    "gp": 5,
-    "fp": 156.5,
-    "ppg": 31.3,
-    "mpg": 31.6,
-    "st": {
-     "PTS": 80.0,
-     "REB": 10.0,
-     "AST": 29.0,
-     "ST": 6.0,
-     "BLK": 3.0,
-     "TO": 6.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
-    "name": "Ace Bailey",
-    "team": "UTA",
-    "pos": [
+     "G",
      "F"
     ],
     "tag": "",
     "wv": false,
     "own": 72.0,
     "gp": 5,
-    "fp": 156.3,
-    "ppg": 31.26,
-    "mpg": 31.6,
+    "fp": 156.7,
+    "ppg": 31.34,
+    "mpg": 29.6,
     "st": {
-     "PTS": 84.0,
-     "REB": 24.0,
-     "AST": 7.0,
-     "ST": 9.0,
-     "BLK": 5.0,
-     "TO": 9.0
+     "PTS": 60.0,
+     "REB": 31.0,
+     "AST": 31.0,
+     "ST": 6.0,
+     "BLK": 1.0,
+     "TO": 8.0
     },
     "q": true,
     "why": "",
-    "pool": []
-   },
-   {
-    "name": "Dillon Brooks",
-    "team": "PHX",
-    "pos": [
+    "pool": [
      "F"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 51.0,
-    "gp": 5,
-    "fp": 153.7,
-    "ppg": 30.74,
-    "mpg": 32.2,
-    "st": {
-     "PTS": 138.0,
-     "REB": 16.0,
-     "AST": 5.0,
-     "ST": 1.0,
-     "BLK": 0.0,
-     "TO": 14.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
+    ]
    },
    {
     "name": "Day'Ron Sharpe",
@@ -5523,64 +5830,91 @@
     "wv": false,
     "own": 86.0,
     "gp": 5,
-    "fp": 153.5,
-    "ppg": 30.7,
-    "mpg": 29.0,
+    "fp": 154.9,
+    "ppg": 30.98,
+    "mpg": 28.8,
     "st": {
-     "PTS": 42.0,
-     "REB": 40.0,
-     "AST": 17.0,
-     "ST": 9.0,
+     "PTS": 32.0,
+     "REB": 42.0,
+     "AST": 21.0,
+     "ST": 10.0,
      "BLK": 6.0,
      "TO": 7.0
     },
     "q": true,
     "why": "",
-    "pool": []
+    "pool": [
+     "C"
+    ]
    },
    {
-    "name": "Jaxson Hayes",
-    "team": "UTA",
+    "name": "Derik Queen",
+    "team": "NOP",
     "pos": [
+     "F",
      "C"
     ],
     "tag": "",
     "wv": false,
-    "own": 23.0,
+    "own": 83.0,
     "gp": 5,
-    "fp": 152.5,
-    "ppg": 30.5,
-    "mpg": 24.8,
+    "fp": 151.2,
+    "ppg": 30.24,
+    "mpg": 22.2,
     "st": {
-     "PTS": 64.0,
-     "REB": 40.0,
-     "AST": 13.0,
-     "ST": 4.0,
-     "BLK": 5.0,
-     "TO": 6.0
+     "PTS": 61.0,
+     "REB": 36.0,
+     "AST": 12.0,
+     "ST": 5.0,
+     "BLK": 8.0,
+     "TO": 10.0
     },
     "q": true,
     "why": "",
     "pool": []
    },
    {
-    "name": "Brice Sensabaugh",
-    "team": "UTA",
+    "name": "Tre Jones",
+    "team": "CHI",
     "pos": [
-     "G",
-     "F"
+     "G"
     ],
     "tag": "",
     "wv": false,
-    "own": 22.0,
-    "gp": 5,
-    "fp": 152.0,
-    "ppg": 30.4,
-    "mpg": 30.0,
+    "own": 35.0,
+    "gp": 6,
+    "fp": 149.6,
+    "ppg": 24.93,
+    "mpg": 21.0,
     "st": {
-     "PTS": 97.0,
-     "REB": 20.0,
-     "AST": 12.0,
+     "PTS": 80.0,
+     "REB": 18.0,
+     "AST": 24.0,
+     "ST": 6.0,
+     "BLK": 1.0,
+     "TO": 9.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
+    "name": "Ayo Dosunmu",
+    "team": "MIN",
+    "pos": [
+     "G"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 87.0,
+    "gp": 6,
+    "fp": 149.3,
+    "ppg": 24.88,
+    "mpg": 34.5,
+    "st": {
+     "PTS": 88.0,
+     "REB": 19.0,
+     "AST": 17.0,
      "ST": 5.0,
      "BLK": 2.0,
      "TO": 8.0
@@ -5590,183 +5924,153 @@
     "pool": []
    },
    {
-    "name": "Danny Wolf",
-    "team": "BKN",
+    "name": "Klay Thompson",
+    "team": "MIA",
     "pos": [
-     "F",
-     "C"
+     "G",
+     "F"
     ],
     "tag": "",
     "wv": false,
-    "own": 36.0,
-    "gp": 5,
-    "fp": 151.0,
-    "ppg": 30.2,
-    "mpg": 28.6,
+    "own": 48.0,
+    "gp": 6,
+    "fp": 148.2,
+    "ppg": 24.7,
+    "mpg": 24.5,
     "st": {
-     "PTS": 65.0,
-     "REB": 45.0,
-     "AST": 16.0,
-     "ST": 3.0,
-     "BLK": 3.0,
-     "TO": 10.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
-    "name": "Brandin Podziemski",
-    "team": "GSW",
-    "pos": [
-     "G"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 82.0,
-    "gp": 4,
-    "fp": 148.5,
-    "ppg": 37.12,
-    "mpg": 35.8,
-    "st": {
-     "PTS": 80.0,
-     "REB": 25.0,
-     "AST": 19.0,
-     "ST": 5.0,
-     "BLK": 0.0,
+     "PTS": 92.0,
+     "REB": 16.0,
+     "AST": 14.0,
+     "ST": 2.0,
+     "BLK": 5.0,
      "TO": 5.0
     },
     "q": true,
     "why": "",
-    "pool": [
-     "G",
-     "ALL"
-    ]
+    "pool": []
    },
    {
-    "name": "Daniel Gafford",
-    "team": "DAL",
+    "name": "Jalen Suggs",
+    "team": "ORL",
     "pos": [
-     "C"
+     "G"
     ],
     "tag": "",
     "wv": false,
-    "own": 54.0,
-    "gp": 4,
-    "fp": 148.3,
-    "ppg": 37.08,
-    "mpg": 28.8,
+    "own": 71.0,
+    "gp": 5,
+    "fp": 147.3,
+    "ppg": 29.46,
+    "mpg": 25.8,
     "st": {
-     "PTS": 61.0,
+     "PTS": 68.0,
      "REB": 29.0,
-     "AST": 9.0,
-     "ST": 9.0,
-     "BLK": 6.0,
-     "TO": 6.0
+     "AST": 19.0,
+     "ST": 7.0,
+     "BLK": 3.0,
+     "TO": 14.0
     },
     "q": true,
     "why": "",
-    "pool": [
-     "C",
-     "ALL"
-    ]
+    "pool": []
    },
    {
-    "name": "John Collins",
-    "team": "DET",
+    "name": "Jalen Smith",
+    "team": "CHI",
     "pos": [
      "F",
      "C"
     ],
     "tag": "",
     "wv": false,
-    "own": 69.0,
-    "gp": 5,
-    "fp": 148.1,
-    "ppg": 29.62,
-    "mpg": 27.6,
+    "own": 74.0,
+    "gp": 6,
+    "fp": 145.9,
+    "ppg": 24.32,
+    "mpg": 25.3,
     "st": {
-     "PTS": 92.0,
-     "REB": 23.0,
-     "AST": 5.0,
-     "ST": 6.0,
+     "PTS": 63.0,
+     "REB": 42.0,
+     "AST": 17.0,
+     "ST": 4.0,
      "BLK": 3.0,
-     "TO": 6.0
+     "TO": 14.0
     },
     "q": true,
     "why": "",
     "pool": []
    },
    {
-    "name": "Matas Buzelis",
-    "team": "CHI",
-    "pos": [
-     "F"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 90.0,
-    "gp": 5,
-    "fp": 147.6,
-    "ppg": 29.52,
-    "mpg": 29.2,
-    "st": {
-     "PTS": 78.0,
-     "REB": 23.0,
-     "AST": 16.0,
-     "ST": 0.0,
-     "BLK": 9.0,
-     "TO": 9.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
-    "name": "Daniss Jenkins",
-    "team": "DET",
+    "name": "Kingston Flemings",
+    "team": "ATL",
     "pos": [
      "G"
     ],
     "tag": "",
     "wv": false,
-    "own": 58.0,
-    "gp": 5,
-    "fp": 145.9,
-    "ppg": 29.18,
-    "mpg": 33.2,
+    "own": 27.0,
+    "gp": 6,
+    "fp": 145.2,
+    "ppg": 24.2,
+    "mpg": 29.2,
     "st": {
-     "PTS": 93.0,
-     "REB": 12.0,
-     "AST": 19.0,
-     "ST": 5.0,
+     "PTS": 56.0,
+     "REB": 21.0,
+     "AST": 42.0,
+     "ST": 3.0,
      "BLK": 1.0,
-     "TO": 8.0
+     "TO": 11.0
     },
     "q": true,
     "why": "",
     "pool": []
    },
    {
-    "name": "Miles Bridges",
+    "name": "Collin Gillespie",
     "team": "PHX",
     "pos": [
+     "G"
+    ],
+    "tag": "Q",
+    "wv": false,
+    "own": 39.0,
+    "gp": 6,
+    "fp": 144.9,
+    "ppg": 24.15,
+    "mpg": 27.5,
+    "st": {
+     "PTS": 68.0,
+     "REB": 22.0,
+     "AST": 27.0,
+     "ST": 6.0,
+     "BLK": 1.0,
+     "TO": 11.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
+    "name": "Aaron Wiggins",
+    "team": "ATL",
+    "pos": [
+     "G",
      "F"
     ],
     "tag": "",
     "wv": false,
-    "own": 87.0,
-    "gp": 5,
-    "fp": 145.4,
-    "ppg": 29.08,
-    "mpg": 28.2,
+    "own": 37.0,
+    "gp": 6,
+    "fp": 142.4,
+    "ppg": 23.73,
+    "mpg": 29.0,
     "st": {
-     "PTS": 81.0,
-     "REB": 27.0,
-     "AST": 14.0,
+     "PTS": 91.0,
+     "REB": 22.0,
+     "AST": 10.0,
      "ST": 5.0,
-     "BLK": 1.0,
-     "TO": 7.0
+     "BLK": 2.0,
+     "TO": 11.0
     },
     "q": true,
     "why": "",
@@ -5780,7 +6084,7 @@
     ],
     "tag": "",
     "wv": false,
-    "own": 39.0,
+    "own": 38.0,
     "gp": 5,
     "fp": 142.1,
     "ppg": 28.42,
@@ -5798,25 +6102,26 @@
     "pool": []
    },
    {
-    "name": "Mikel Brown Jr.",
+    "name": "Danny Wolf",
     "team": "BKN",
     "pos": [
-     "G"
+     "F",
+     "C"
     ],
     "tag": "",
     "wv": false,
-    "own": 36.0,
+    "own": 35.0,
     "gp": 5,
-    "fp": 141.5,
-    "ppg": 28.3,
-    "mpg": 30.6,
+    "fp": 141.4,
+    "ppg": 28.28,
+    "mpg": 26.6,
     "st": {
-     "PTS": 92.0,
-     "REB": 15.0,
-     "AST": 21.0,
-     "ST": 3.0,
-     "BLK": 1.0,
-     "TO": 12.0
+     "PTS": 62.0,
+     "REB": 42.0,
+     "AST": 14.0,
+     "ST": 4.0,
+     "BLK": 2.0,
+     "TO": 10.0
     },
     "q": true,
     "why": "",
@@ -5830,7 +6135,7 @@
     ],
     "tag": "",
     "wv": false,
-    "own": 55.0,
+    "own": 56.0,
     "gp": 4,
     "fp": 140.7,
     "ppg": 35.17,
@@ -5851,57 +6156,30 @@
     ]
    },
    {
-    "name": "Derik Queen",
-    "team": "NOP",
+    "name": "Isaiah Joe",
+    "team": "DET",
     "pos": [
-     "F",
-     "C"
+     "G",
+     "F"
     ],
     "tag": "",
     "wv": false,
-    "own": 82.0,
+    "own": 50.0,
     "gp": 5,
     "fp": 139.6,
     "ppg": 27.92,
-    "mpg": 21.2,
+    "mpg": 33.2,
     "st": {
-     "PTS": 54.0,
-     "REB": 33.0,
-     "AST": 12.0,
-     "ST": 5.0,
-     "BLK": 8.0,
-     "TO": 11.0
+     "PTS": 68.0,
+     "REB": 13.0,
+     "AST": 20.0,
+     "ST": 11.0,
+     "BLK": 1.0,
+     "TO": 10.0
     },
     "q": true,
     "why": "",
     "pool": []
-   },
-   {
-    "name": "De'Aaron Fox",
-    "team": "SAS",
-    "pos": [
-     "G"
-    ],
-    "tag": "O",
-    "wv": false,
-    "own": 88.0,
-    "gp": 4,
-    "fp": 139.2,
-    "ppg": 34.8,
-    "mpg": 33.2,
-    "st": {
-     "PTS": 68.0,
-     "REB": 21.0,
-     "AST": 30.0,
-     "ST": 0.0,
-     "BLK": 3.0,
-     "TO": 8.0
-    },
-    "q": true,
-    "why": "",
-    "pool": [
-     "G"
-    ]
    },
    {
     "name": "Aaron Nesmith",
@@ -5912,7 +6190,7 @@
     ],
     "tag": "",
     "wv": false,
-    "own": 19.0,
+    "own": 21.0,
     "gp": 5,
     "fp": 139.1,
     "ppg": 27.82,
@@ -5930,106 +6208,107 @@
     "pool": []
    },
    {
-    "name": "Jusuf Nurkić",
-    "team": "UTA",
-    "pos": [
-     "C"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 73.0,
-    "gp": 5,
-    "fp": 137.2,
-    "ppg": 27.44,
-    "mpg": 21.6,
-    "st": {
-     "PTS": 43.0,
-     "REB": 41.0,
-     "AST": 30.0,
-     "ST": 6.0,
-     "BLK": 0.0,
-     "TO": 18.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
-    "name": "De'Andre Hunter",
-    "team": "SAC",
-    "pos": [
-     "F"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 44.0,
-    "gp": 5,
-    "fp": 133.3,
-    "ppg": 26.66,
-    "mpg": 35.8,
-    "st": {
-     "PTS": 81.0,
-     "REB": 19.0,
-     "AST": 11.0,
-     "ST": 8.0,
-     "BLK": 1.0,
-     "TO": 14.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
-    "name": "Jared McCain",
-    "team": "OKC",
+    "name": "Brayden Burries",
+    "team": "MIL",
     "pos": [
      "G"
     ],
     "tag": "",
     "wv": false,
-    "own": 43.0,
+    "own": 39.0,
     "gp": 5,
-    "fp": 130.3,
-    "ppg": 26.06,
-    "mpg": 29.8,
+    "fp": 137.4,
+    "ppg": 27.48,
+    "mpg": 23.4,
     "st": {
-     "PTS": 90.0,
-     "REB": 9.0,
-     "AST": 9.0,
-     "ST": 5.0,
-     "BLK": 1.0,
-     "TO": 2.0
+     "PTS": 65.0,
+     "REB": 27.0,
+     "AST": 16.0,
+     "ST": 7.0,
+     "BLK": 0.0,
+     "TO": 5.0
     },
     "q": true,
     "why": "",
     "pool": []
    },
    {
-    "name": "Rudy Gobert",
-    "team": "MIN",
+    "name": "Tari Eason",
+    "team": "HOU",
     "pos": [
+     "G",
+     "F"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 34.0,
+    "gp": 5,
+    "fp": 136.3,
+    "ppg": 27.26,
+    "mpg": 25.4,
+    "st": {
+     "PTS": 58.0,
+     "REB": 34.0,
+     "AST": 7.0,
+     "ST": 5.0,
+     "BLK": 7.0,
+     "TO": 9.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
+    "name": "Isaiah Stewart",
+    "team": "MEM",
+    "pos": [
+     "F",
      "C"
     ],
     "tag": "",
     "wv": false,
-    "own": 87.0,
-    "gp": 4,
-    "fp": 130.2,
-    "ppg": 32.55,
-    "mpg": 33.0,
+    "own": 9.0,
+    "gp": 6,
+    "fp": 130.9,
+    "ppg": 21.82,
+    "mpg": 20.2,
     "st": {
-     "PTS": 45.0,
-     "REB": 41.0,
-     "AST": 12.0,
-     "ST": 2.0,
-     "BLK": 5.0,
-     "TO": 3.0
+     "PTS": 61.0,
+     "REB": 37.0,
+     "AST": 3.0,
+     "ST": 1.0,
+     "BLK": 8.0,
+     "TO": 6.0
     },
     "q": true,
     "why": "",
-    "pool": [
-     "C"
-    ]
+    "pool": []
+   },
+   {
+    "name": "Landry Shamet",
+    "team": "NYK",
+    "pos": [
+     "G",
+     "F"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 12.0,
+    "gp": 6,
+    "fp": 130.8,
+    "ppg": 21.8,
+    "mpg": 30.8,
+    "st": {
+     "PTS": 70.0,
+     "REB": 24.0,
+     "AST": 14.0,
+     "ST": 6.0,
+     "BLK": 0.0,
+     "TO": 7.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
    },
    {
     "name": "Derrick Jones Jr.",
@@ -6039,7 +6318,7 @@
     ],
     "tag": "",
     "wv": false,
-    "own": 19.0,
+    "own": 18.0,
     "gp": 5,
     "fp": 129.8,
     "ppg": 25.96,
@@ -6057,6 +6336,57 @@
     "pool": []
    },
    {
+    "name": "Jalen Green",
+    "team": "NOP",
+    "pos": [
+     "G",
+     "F"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 63.0,
+    "gp": 5,
+    "fp": 129.0,
+    "ppg": 25.8,
+    "mpg": 29.0,
+    "st": {
+     "PTS": 69.0,
+     "REB": 20.0,
+     "AST": 16.0,
+     "ST": 5.0,
+     "BLK": 2.0,
+     "TO": 9.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
+    "name": "Jamison Battle",
+    "team": "TOR",
+    "pos": [
+     "F"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 5.0,
+    "gp": 6,
+    "fp": 127.1,
+    "ppg": 21.18,
+    "mpg": 24.8,
+    "st": {
+     "PTS": 75.0,
+     "REB": 33.0,
+     "AST": 5.0,
+     "ST": 3.0,
+     "BLK": 0.0,
+     "TO": 4.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
     "name": "Scoot Henderson",
     "team": "POR",
     "pos": [
@@ -6064,7 +6394,7 @@
     ],
     "tag": "",
     "wv": false,
-    "own": 26.0,
+    "own": 28.0,
     "gp": 5,
     "fp": 127.0,
     "ppg": 25.4,
@@ -6082,73 +6412,23 @@
     "pool": []
    },
    {
-    "name": "Tre Jones",
-    "team": "CHI",
+    "name": "Kris Murray",
+    "team": "MEM",
     "pos": [
-     "G"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 35.0,
-    "gp": 5,
-    "fp": 125.0,
-    "ppg": 25.0,
-    "mpg": 21.6,
-    "st": {
-     "PTS": 67.0,
-     "REB": 15.0,
-     "AST": 20.0,
-     "ST": 6.0,
-     "BLK": 0.0,
-     "TO": 8.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
-    "name": "Jalen Smith",
-    "team": "CHI",
-    "pos": [
-     "F",
-     "C"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 74.0,
-    "gp": 5,
-    "fp": 124.0,
-    "ppg": 24.8,
-    "mpg": 24.6,
-    "st": {
-     "PTS": 59.0,
-     "REB": 35.0,
-     "AST": 14.0,
-     "ST": 2.0,
-     "BLK": 3.0,
-     "TO": 13.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
-    "name": "Cameron Johnson",
-    "team": "DEN",
-    "pos": [
+     "G",
      "F"
     ],
     "tag": "",
     "wv": false,
-    "own": 33.0,
-    "gp": 5,
-    "fp": 122.0,
-    "ppg": 24.4,
-    "mpg": 25.8,
+    "own": 6.0,
+    "gp": 6,
+    "fp": 126.7,
+    "ppg": 21.12,
+    "mpg": 27.3,
     "st": {
-     "PTS": 58.0,
-     "REB": 15.0,
-     "AST": 14.0,
+     "PTS": 36.0,
+     "REB": 36.0,
+     "AST": 15.0,
      "ST": 7.0,
      "BLK": 4.0,
      "TO": 8.0
@@ -6158,25 +6438,50 @@
     "pool": []
    },
    {
-    "name": "Aaron Wiggins",
-    "team": "ATL",
+    "name": "Josh Hart",
+    "team": "NYK",
     "pos": [
      "G",
      "F"
     ],
     "tag": "",
     "wv": false,
-    "own": 36.0,
+    "own": 78.0,
     "gp": 5,
-    "fp": 121.2,
-    "ppg": 24.24,
-    "mpg": 29.2,
+    "fp": 125.4,
+    "ppg": 25.08,
+    "mpg": 31.0,
     "st": {
-     "PTS": 73.0,
-     "REB": 21.0,
-     "AST": 8.0,
+     "PTS": 49.0,
+     "REB": 27.0,
+     "AST": 22.0,
      "ST": 4.0,
-     "BLK": 2.0,
+     "BLK": 1.0,
+     "TO": 4.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
+    "name": "Wendell Carter Jr.",
+    "team": "ORL",
+    "pos": [
+     "C"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 76.0,
+    "gp": 5,
+    "fp": 125.3,
+    "ppg": 25.06,
+    "mpg": 30.0,
+    "st": {
+     "PTS": 51.0,
+     "REB": 44.0,
+     "AST": 5.0,
+     "ST": 3.0,
+     "BLK": 4.0,
      "TO": 7.0
     },
     "q": true,
@@ -6184,202 +6489,25 @@
     "pool": []
    },
    {
-    "name": "Klay Thompson",
-    "team": "MIA",
+    "name": "Khaman Maluach",
+    "team": "PHX",
     "pos": [
-     "G",
-     "F"
+     "C"
     ],
     "tag": "",
     "wv": false,
-    "own": 46.0,
-    "gp": 5,
-    "fp": 121.1,
-    "ppg": 24.22,
-    "mpg": 23.8,
+    "own": 36.0,
+    "gp": 6,
+    "fp": 125.2,
+    "ppg": 20.87,
+    "mpg": 22.5,
     "st": {
-     "PTS": 78.0,
-     "REB": 13.0,
-     "AST": 11.0,
+     "PTS": 42.0,
+     "REB": 51.0,
+     "AST": 6.0,
      "ST": 2.0,
-     "BLK": 3.0,
-     "TO": 4.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
-    "name": "Brayden Burries",
-    "team": "MIL",
-    "pos": [
-     "G"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 37.0,
-    "gp": 5,
-    "fp": 120.7,
-    "ppg": 24.14,
-    "mpg": 21.2,
-    "st": {
-     "PTS": 51.0,
-     "REB": 26.0,
-     "AST": 15.0,
-     "ST": 7.0,
-     "BLK": 0.0,
-     "TO": 5.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
-    "name": "Ayo Dosunmu",
-    "team": "MIN",
-    "pos": [
-     "G"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 86.0,
-    "gp": 5,
-    "fp": 120.5,
-    "ppg": 24.1,
-    "mpg": 34.2,
-    "st": {
-     "PTS": 70.0,
-     "REB": 15.0,
-     "AST": 15.0,
-     "ST": 4.0,
-     "BLK": 2.0,
-     "TO": 8.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
-    "name": "Andrew Nembhard",
-    "team": "IND",
-    "pos": [
-     "G"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 72.0,
-    "gp": 5,
-    "fp": 120.1,
-    "ppg": 24.02,
-    "mpg": 31.0,
-    "st": {
-     "PTS": 35.0,
-     "REB": 13.0,
-     "AST": 37.0,
-     "ST": 6.0,
-     "BLK": 2.0,
-     "TO": 10.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
-    "name": "Peyton Watson",
-    "team": "CLE",
-    "pos": [
-     "F"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 52.0,
-    "gp": 5,
-    "fp": 119.6,
-    "ppg": 23.92,
-    "mpg": 28.0,
-    "st": {
-     "PTS": 62.0,
-     "REB": 18.0,
-     "AST": 10.0,
-     "ST": 7.0,
-     "BLK": 2.0,
-     "TO": 6.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
-    "name": "Ryan Rollins",
-    "team": "MIL",
-    "pos": [
-     "G"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 78.0,
-    "gp": 5,
-    "fp": 119.5,
-    "ppg": 23.9,
-    "mpg": 26.4,
-    "st": {
-     "PTS": 55.0,
-     "REB": 15.0,
-     "AST": 23.0,
-     "ST": 5.0,
-     "BLK": 2.0,
-     "TO": 9.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
-    "name": "Keegan Murray",
-    "team": "SAC",
-    "pos": [
-     "F"
-    ],
-    "tag": "O",
-    "wv": false,
-    "own": 58.0,
-    "gp": 4,
-    "fp": 119.4,
-    "ppg": 29.85,
-    "mpg": 34.5,
-    "st": {
-     "PTS": 52.0,
-     "REB": 27.0,
-     "AST": 8.0,
-     "ST": 5.0,
      "BLK": 4.0,
-     "TO": 4.0
-    },
-    "q": true,
-    "why": "",
-    "pool": []
-   },
-   {
-    "name": "Grayson Allen",
-    "team": "CHA",
-    "pos": [
-     "G",
-     "F"
-    ],
-    "tag": "",
-    "wv": false,
-    "own": 34.0,
-    "gp": 5,
-    "fp": 118.1,
-    "ppg": 23.62,
-    "mpg": 29.8,
-    "st": {
-     "PTS": 59.0,
-     "REB": 23.0,
-     "AST": 13.0,
-     "ST": 5.0,
-     "BLK": 1.0,
-     "TO": 6.0
+     "TO": 5.0
     },
     "q": true,
     "why": "",
@@ -6393,18 +6521,44 @@
     ],
     "tag": "",
     "wv": false,
-    "own": 12.0,
-    "gp": 5,
-    "fp": 117.9,
-    "ppg": 23.58,
-    "mpg": 24.6,
+    "own": 11.0,
+    "gp": 6,
+    "fp": 122.9,
+    "ppg": 20.48,
+    "mpg": 23.5,
     "st": {
-     "PTS": 55.0,
+     "PTS": 58.0,
      "REB": 7.0,
      "AST": 27.0,
-     "ST": 5.0,
+     "ST": 6.0,
      "BLK": 2.0,
-     "TO": 7.0
+     "TO": 8.0
+    },
+    "q": true,
+    "why": "",
+    "pool": []
+   },
+   {
+    "name": "John Collins",
+    "team": "DET",
+    "pos": [
+     "F",
+     "C"
+    ],
+    "tag": "",
+    "wv": false,
+    "own": 70.0,
+    "gp": 5,
+    "fp": 122.0,
+    "ppg": 24.4,
+    "mpg": 25.2,
+    "st": {
+     "PTS": 67.0,
+     "REB": 20.0,
+     "AST": 6.0,
+     "ST": 6.0,
+     "BLK": 4.0,
+     "TO": 8.0
     },
     "q": true,
     "why": "",
@@ -6416,55 +6570,55 @@
   "season": {
    "G": {
     "name": "Jeremiah Fears",
-    "ppg": 31.75
+    "ppg": 31.38
    },
    "F": {
     "name": "Brandon Ingram",
     "ppg": 35.23
    },
    "C": {
-    "name": "Alperen Şengün",
-    "ppg": 46.44
+    "name": "Daniel Gafford",
+    "ppg": 27.23
    },
    "ALL": {
-    "name": "Jeremiah Fears",
-    "ppg": 31.75
+    "name": "Daniel Gafford",
+    "ppg": 27.23
    }
   },
   "l30": {
    "G": {
     "name": "Davion Mitchell",
-    "ppg": 32.36
+    "ppg": 31.82
    },
    "F": {
     "name": "Brandon Ingram",
     "ppg": 35.23
    },
    "C": {
-    "name": "Alperen Şengün",
-    "ppg": 43.32
+    "name": "Daniel Gafford",
+    "ppg": 31.37
    },
    "ALL": {
-    "name": "Davion Mitchell",
-    "ppg": 32.36
+    "name": "Daniel Gafford",
+    "ppg": 31.37
    }
   },
   "l14": {
    "G": {
     "name": "Jeremiah Fears",
-    "ppg": 29.54
+    "ppg": 27.76
    },
    "F": {
     "name": "Julius Randle",
-    "ppg": 39.58
+    "ppg": 39.52
    },
    "C": {
-    "name": "Alperen Şengün",
-    "ppg": 47.92
+    "name": "Daniel Gafford",
+    "ppg": 45.83
    },
    "ALL": {
     "name": "Jeremiah Fears",
-    "ppg": 29.54
+    "ppg": 27.76
    }
   }
  }
