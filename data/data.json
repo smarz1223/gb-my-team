@@ -3,7 +3,7 @@
   "masthead": "Marion Hall of Fame",
   "team": "Marion HoF 2027",
   "season_label": "2026-27",
-  "updated": "Thu Dec 17, 1:00 PM ET",
+  "updated": "Thu Dec 17, 2:01 PM ET",
   "pull_date": "Thu Dec 17",
   "weights": {
    "PTS": 1.0,
@@ -29,7 +29,7 @@
     "min_gp": 14,
     "max_gp": 28,
     "members": [
-     "Kyrie IrvingD",
+     "Kyrie Irving",
      "Kyshawn George",
      "Ayo Dosunmu",
      "Anthony Black",
@@ -68,7 +68,7 @@
     "min_gp": 14,
     "max_gp": 28,
     "members": [
-     "Kyrie IrvingD",
+     "Kyrie Irving",
      "Kyshawn George",
      "Ayo Dosunmu",
      "Anthony Black",
@@ -3082,7 +3082,7 @@
     ],
     "tag": "",
     "wv": false,
-    "own": 43.0,
+    "own": 44.0,
     "gp": 28,
     "fp": 705.3,
     "ppg": 25.19,
@@ -3203,12 +3203,12 @@
     ]
    },
    {
-    "name": "Kyrie IrvingD",
+    "name": "Kyrie Irving",
     "team": "DAL",
     "pos": [
      "G"
     ],
-    "tag": "",
+    "tag": "O",
     "wv": true,
     "own": 98.0,
     "gp": 20,
@@ -3755,7 +3755,7 @@
     ],
     "tag": "O",
     "wv": false,
-    "own": 63.0,
+    "own": 62.0,
     "gp": 22,
     "fp": 603.8,
     "ppg": 27.45,
@@ -4126,7 +4126,7 @@
     ],
     "tag": "",
     "wv": false,
-    "own": 43.0,
+    "own": 44.0,
     "gp": 14,
     "fp": 415.8,
     "ppg": 29.7,
@@ -5761,7 +5761,7 @@
     ],
     "tag": "",
     "wv": false,
-    "own": 43.0,
+    "own": 44.0,
     "gp": 5,
     "fp": 150.7,
     "ppg": 30.14,
